@@ -1,0 +1,367 @@
+{
+ "by_ambient_mode2": {
+  "-10": {
+   "falsepos": 0,
+   "fault_detected": 302,
+   "fault_trials": 302,
+   "trials": 370
+  },
+  "0": {
+   "falsepos": 0,
+   "fault_detected": 339,
+   "fault_trials": 339,
+   "trials": 393
+  },
+  "25": {
+   "falsepos": 0,
+   "fault_detected": 299,
+   "fault_trials": 299,
+   "trials": 358
+  },
+  "40": {
+   "falsepos": 0,
+   "fault_detected": 310,
+   "fault_trials": 310,
+   "trials": 379
+  }
+ },
+ "by_batch": {
+  "classic_8cell": {
+   "falsepos": 0,
+   "per_fault": {
+    "FREEZE": {
+     "detected": 250,
+     "trials": 250
+    },
+    "MM": {
+     "detected": 250,
+     "trials": 250
+    },
+    "NONE": {
+     "detected": 0,
+     "trials": 250
+    },
+    "OT": {
+     "detected": 250,
+     "trials": 250
+    },
+    "OV": {
+     "detected": 250,
+     "trials": 250
+    },
+    "UV": {
+     "detected": 250,
+     "trials": 250
+    }
+   },
+   "trials": 1500
+  },
+  "condition_16cell": {
+   "falsepos": 0,
+   "per_fault": {
+    "FREEZE": {
+     "detected": 250,
+     "trials": 250
+    },
+    "MM": {
+     "detected": 250,
+     "trials": 250
+    },
+    "NONE": {
+     "detected": 0,
+     "trials": 250
+    },
+    "OT": {
+     "detected": 250,
+     "trials": 250
+    },
+    "OV": {
+     "detected": 250,
+     "trials": 250
+    },
+    "UV": {
+     "detected": 250,
+     "trials": 250
+    }
+   },
+   "trials": 1500
+  }
+ },
+ "by_fault": {
+  "FREEZE": {
+   "detected": 500,
+   "falsepos": 0,
+   "trials": 500
+  },
+  "MM": {
+   "detected": 500,
+   "falsepos": 0,
+   "trials": 500
+  },
+  "NONE": {
+   "detected": 0,
+   "falsepos": 0,
+   "trials": 500
+  },
+  "OT": {
+   "detected": 500,
+   "falsepos": 0,
+   "trials": 500
+  },
+  "OV": {
+   "detected": 500,
+   "falsepos": 0,
+   "trials": 500
+  },
+  "UV": {
+   "detected": 500,
+   "falsepos": 0,
+   "trials": 500
+  }
+ },
+ "det_lat_samples": {
+  "MM": {
+   "max": 4,
+   "mean": 1.09,
+   "min": 0,
+   "n": 500,
+   "p50": 1,
+   "p95": 4,
+   "p99": 4
+  },
+  "OT": {
+   "max": 4,
+   "mean": 1.18,
+   "min": 0,
+   "n": 500,
+   "p50": 1,
+   "p95": 4,
+   "p99": 4
+  },
+  "OV": {
+   "max": 3,
+   "mean": 0.81,
+   "min": 0,
+   "n": 500,
+   "p50": 0,
+   "p95": 3,
+   "p99": 3
+  },
+  "UV": {
+   "max": 3,
+   "mean": 0.87,
+   "min": 0,
+   "n": 500,
+   "p50": 0,
+   "p95": 3,
+   "p99": 3
+  }
+ },
+ "latency_hist": {
+  "MM": {
+   "0": 239,
+   "1": 67,
+   "2": 135,
+   "3": 30,
+   "4": 29
+  },
+  "OT": {
+   "0": 241,
+   "1": 67,
+   "2": 123,
+   "4": 69
+  },
+  "OV": {
+   "0": 258,
+   "1": 132,
+   "2": 56,
+   "3": 54
+  },
+  "UV": {
+   "0": 254,
+   "1": 129,
+   "2": 47,
+   "3": 70
+  }
+ },
+ "none_trials_mode2_axes": {
+  "any_fault_counter": 0,
+  "falsepos": 0,
+  "plain": 0,
+  "total": 250,
+  "with_both": 182,
+  "with_degraded_cell": 250,
+  "with_sensor_noise": 182
+ },
+ "sens_lat_hist": {
+  "302": 74,
+  "303": 411,
+  "304": 7,
+  "305": 4,
+  "306": 2,
+  "307": 1,
+  "315": 1
+ },
+ "sens_lat_ms": {
+  "max": 315,
+  "mean": 302.93,
+  "min": 302,
+  "n": 500,
+  "p50": 303,
+  "p95": 303,
+  "p99": 305
+ },
+ "source": "recomputed from verification/scale-gen1.log, scale-gen2.log, scale-sup.log; cross-checked against verification/scale-results.json",
+ "style_by_fault": {
+  "MM": {
+   "ramp": {
+    "detected": 261,
+    "latency": {
+     "max": 4,
+     "mean": 2.08,
+     "min": 1,
+     "n": 261,
+     "p50": 2,
+     "p95": 4,
+     "p99": 4
+    },
+    "trials": 261
+   },
+   "step": {
+    "detected": 239,
+    "latency": {
+     "max": 0,
+     "mean": 0.0,
+     "min": 0,
+     "n": 239,
+     "p50": 0,
+     "p95": 0,
+     "p99": 0
+    },
+    "trials": 239
+   }
+  },
+  "OT": {
+   "ramp": {
+    "detected": 259,
+    "latency": {
+     "max": 4,
+     "mean": 2.27,
+     "min": 1,
+     "n": 259,
+     "p50": 2,
+     "p95": 4,
+     "p99": 4
+    },
+    "trials": 259
+   },
+   "step": {
+    "detected": 241,
+    "latency": {
+     "max": 0,
+     "mean": 0.0,
+     "min": 0,
+     "n": 241,
+     "p50": 0,
+     "p95": 0,
+     "p99": 0
+    },
+    "trials": 241
+   }
+  },
+  "OV": {
+   "ramp": {
+    "detected": 242,
+    "latency": {
+     "max": 3,
+     "mean": 1.68,
+     "min": 1,
+     "n": 242,
+     "p50": 1,
+     "p95": 3,
+     "p99": 3
+    },
+    "trials": 242
+   },
+   "step": {
+    "detected": 258,
+    "latency": {
+     "max": 0,
+     "mean": 0.0,
+     "min": 0,
+     "n": 258,
+     "p50": 0,
+     "p95": 0,
+     "p99": 0
+    },
+    "trials": 258
+   }
+  },
+  "UV": {
+   "ramp": {
+    "detected": 256,
+    "latency": {
+     "max": 3,
+     "mean": 1.69,
+     "min": 0,
+     "n": 256,
+     "p50": 1,
+     "p95": 3,
+     "p99": 3
+    },
+    "trials": 256
+   },
+   "step": {
+    "detected": 244,
+    "latency": {
+     "max": 0,
+     "mean": 0.0,
+     "min": 0,
+     "n": 244,
+     "p50": 0,
+     "p95": 0,
+     "p99": 0
+    },
+    "trials": 244
+   }
+  }
+ },
+ "style_value_faults": {
+  "ramp": {
+   "detected": 1018,
+   "latency": {
+    "max": 4,
+    "mean": 1.94,
+    "min": 0,
+    "n": 1018,
+    "p50": 2,
+    "p95": 4,
+    "p99": 4
+   },
+   "latency_hist": {
+    "0": 10,
+    "1": 395,
+    "2": 361,
+    "3": 154,
+    "4": 98
+   },
+   "trials": 1018
+  },
+  "step": {
+   "detected": 982,
+   "latency": {
+    "max": 0,
+    "mean": 0.0,
+    "min": 0,
+    "n": 982,
+    "p50": 0,
+    "p95": 0,
+    "p99": 0
+   },
+   "latency_hist": {
+    "0": 982
+   },
+   "trials": 982
+  }
+ }
+}

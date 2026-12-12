@@ -108,3 +108,58 @@ detected; 0 C: 339/339; 25 C: 299/299; 40 C: 310/310 - and
 zero false positives at every ambient, i.e. the degraded cell
 and sensor noise never pushed a healthy pack over a threshold,
 and cold/heat never hid a real fault.
+
+## Re-analysis of the scale run (2026-12-13)
+
+No new measurement: the committed raw logs were re-joined
+(generator TRUTH lines x supervisor TRIAL lines, positionally -
+the driver ran the classic batch first, then the condition
+batch, against one supervisor session) by
+`tools/analyze_scale.py`, and every aggregate published above
+was recomputed. **The recomputation reproduces
+verification/scale-results.json exactly** (per-fault counts,
+per-ambient counts, all latency percentiles and means); the
+script aborts on any mismatch. Full output:
+verification/scale-analysis.json; chart:
+verification/scale-results-chart.png (tools/plot_scale.py).
+
+### Step vs ramp (value faults, 2,000 trials)
+
+Latency is counted from the generator's injection marker. For
+a step fault the first injected sample is already out of
+envelope; for a ramp the value is inside the envelope until
+the ramp crosses the threshold, so ramp latency is the
+waveform's own crossing time.
+
+| Fault | Step trials | Step detected | Step latency | Ramp trials | Ramp detected | Ramp latency p50 / max / mean |
+|---|---|---|---|---|---|---|
+| OV | 258 | 258 | **0 in every trial** | 242 | 242 | 1 / 3 / 1.68 |
+| UV | 244 | 244 | **0 in every trial** | 256 | 256 | 1 / 3 / 1.69 |
+| OT | 241 | 241 | **0 in every trial** | 259 | 259 | 2 / 4 / 2.27 |
+| MM | 239 | 239 | **0 in every trial** | 261 | 261 | 2 / 4 / 2.08 |
+| Total | 982 | 982 | min = p50 = p95 = max = **0** | 1,018 | 1,018 | mean 1.94, max 4 |
+
+So the supervisor adds no detection delay of its own: across
+982 step trials there is not one trial in which an
+out-of-envelope sample passed unchecked, and the non-zero
+latencies in the pooled statistics are entirely the ramps
+reaching their thresholds.
+
+### Per batch
+
+Each batch independently covers every fault type 250 times:
+
+| Batch | Trials | Per fault type | False-positive trials |
+|---|---|---|---|
+| classic (8 cells, seeds 1000-2499) | 1,500 | 250/250 detected, all six types | 0 |
+| condition axes (16 cells, seeds 5000-6499) | 1,500 | 250/250 detected, all six types | 0 |
+
+### No-fault trials under the condition axes
+
+All 250 NONE trials of the condition batch carried a degraded
+cell (baseline sag 0.15-0.30 V); 182 of them also carried
+per-sample sensor noise (up to 0.03 V). **None of the 250
+produced a single fault counter of any rule.** Together with
+the classic batch, 500/500 no-fault trials graded completely
+clean - the healthy-but-degraded pack stays inside its
+envelope and the supervisor never trips on it.

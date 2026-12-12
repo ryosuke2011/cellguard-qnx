@@ -36,3 +36,6 @@ step/ramp style and magnitude by PRNG) and grades each trial
 against the generator's marker, printing one TRIAL line per
 trial. Run at 4 and 16 cells; aggregated in guest-test.sh and
 gated by QNX Forge. Results and latency statistics: RESULTS.md.
+The campaign later scaled to 3,000 trials (RESULTS.md "Scale
+run"), and the safety argument - claims, mechanisms, evidence
+and limits - is written out in SAFETY-CASE.md.
