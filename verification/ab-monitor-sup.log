@@ -1,0 +1,1803 @@
+
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=302ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 45
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=302 samples=80 opened=0 exposed=0 sens_exposed_ms=505 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 46 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=35 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 35 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=46 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 44 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=37 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 28 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=53 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 24
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=550 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 38 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=43 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 35 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=46 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 31 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=50 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 44 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=37 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 44
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=470 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 42 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=39 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 41 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=40 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 33 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=48 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 31 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=50 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 42
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=374 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 34 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=47 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 43 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=38 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 30 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=4 sens_lat_ms=0 samples=80 opened=0 exposed=51 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 38 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=43 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 28
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=555 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 36 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=45 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 30 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=51 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 28 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=53 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 25 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=56 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 41
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=337 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 32 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=49 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 25 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=56 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 39 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=42 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 36 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=45 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 45
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=465 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 37 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=44 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 34 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=47 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 31 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=50 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 36 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=45 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=305ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 33
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=305 samples=80 opened=0 exposed=0 sens_exposed_ms=579 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 25 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=56 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 26 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=55 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 34 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=47 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 25 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=56 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 32
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=771 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 40 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=41 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 41 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=40 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 45 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=36 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 34 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=47 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 34
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=481 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 46 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=35 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 32 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=3 sens_lat_ms=0 samples=80 opened=0 exposed=49 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 30 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=51 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 44 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=37 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=302ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 45
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=302 samples=80 opened=0 exposed=0 sens_exposed_ms=623 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 40 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=41 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 26 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=55 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 47 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=34 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 48 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=33 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 39
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=355 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 32 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=3 sens_lat_ms=0 samples=80 opened=0 exposed=49 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 45 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=36 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 34 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=47 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 34 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=47 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=304ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 31
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=304 samples=80 opened=0 exposed=0 sens_exposed_ms=660 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 44 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=37 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 44 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=37 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 47 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=4 sens_lat_ms=0 samples=80 opened=0 exposed=34 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 33 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=48 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=309ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 35
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=309 samples=80 opened=0 exposed=0 sens_exposed_ms=400 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 25 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=56 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 45 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=3 sens_lat_ms=0 samples=80 opened=0 exposed=36 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 45 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=36 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 27 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=54 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=308ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 38
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=308 samples=80 opened=0 exposed=0 sens_exposed_ms=595 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 41 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=40 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 29 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=52 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 41 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=40 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 23 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=58 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=389ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 32
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=389 samples=80 opened=0 exposed=0 sens_exposed_ms=467 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 39 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=42 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 44 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=37 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 27 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=54 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 32 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=49 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 46
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=504 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 35 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=46 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 45 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=36 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 44 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=37 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 37 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=44 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=304ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 39
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=304 samples=80 opened=0 exposed=0 sens_exposed_ms=490 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 31 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=3 sens_lat_ms=0 samples=80 opened=0 exposed=50 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 42 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=3 sens_lat_ms=0 samples=80 opened=0 exposed=39 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 31 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=50 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 38 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=43 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 42
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=340 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 45 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=36 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 29 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=52 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 33 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=48 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 31 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=50 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 47
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=762 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 45 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=36 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 32 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=49 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 39 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=42 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 35 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=46 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 46
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=356 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 31 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=50 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 46 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=3 sens_lat_ms=0 samples=80 opened=0 exposed=35 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 28 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=53 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 36 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=45 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 39
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=769 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 35 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=3 sens_lat_ms=0 samples=80 opened=0 exposed=46 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 44 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=37 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 25 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=56 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 36 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=4 sens_lat_ms=0 samples=80 opened=0 exposed=45 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=302ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 31
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=302 samples=80 opened=0 exposed=0 sens_exposed_ms=506 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 45 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=36 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 38 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=3 sens_lat_ms=0 samples=80 opened=0 exposed=43 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 46 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=35 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 44 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=37 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 27
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=713 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 23 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=58 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 45 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=36 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 40 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=41 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 33 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=4 sens_lat_ms=0 samples=80 opened=0 exposed=48 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 40
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=575 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 43 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=38 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 27 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=54 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 25 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=56 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 40 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=3 sens_lat_ms=0 samples=80 opened=0 exposed=41 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 46
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=698 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 36 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=45 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 25 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=56 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 35 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=46 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 33 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=48 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=302ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 32
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=302 samples=80 opened=0 exposed=0 sens_exposed_ms=442 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 43 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=38 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 42 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=3 sens_lat_ms=0 samples=80 opened=0 exposed=39 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 24 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=57 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 47 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=34 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=302ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 28
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=302 samples=80 opened=0 exposed=0 sens_exposed_ms=470 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 41 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=40 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 36 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=3 sens_lat_ms=0 samples=80 opened=0 exposed=45 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 37 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=44 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 42 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=39 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 44
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=653 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 37 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=3 sens_lat_ms=0 samples=80 opened=0 exposed=44 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 35 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=46 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 32 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=49 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 35 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=46 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 28
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=652 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 46 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=35 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 34 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=47 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 39 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=42 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 30 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=51 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 35
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=632 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 28 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=53 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 30 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=51 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 34 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=47 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 36 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=45 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 45
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=673 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 44 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=37 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 26 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=55 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 25 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=56 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 46 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=35 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 38
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=768 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 43 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=3 sens_lat_ms=0 samples=80 opened=0 exposed=38 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 44 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=37 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 43 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=38 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 23 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=58 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=304ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 28
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=304 samples=80 opened=0 exposed=0 sens_exposed_ms=663 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 34 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=47 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 29 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=52 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 42 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=39 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 37 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=44 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 40
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=696 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 30 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=51 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 35 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=46 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 37 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=44 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 36 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=4 sens_lat_ms=0 samples=80 opened=0 exposed=45 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=302ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 31
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=302 samples=80 opened=0 exposed=0 sens_exposed_ms=309 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 27 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=54 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 24 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=57 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 30 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=4 sens_lat_ms=0 samples=80 opened=0 exposed=51 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 27 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=54 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=302ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 32
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=302 samples=80 opened=0 exposed=0 sens_exposed_ms=500 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 46 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=3 sens_lat_ms=0 samples=80 opened=0 exposed=35 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 41 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=40 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 35 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=46 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 30 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=3 sens_lat_ms=0 samples=80 opened=0 exposed=51 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=304ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 34
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=304 samples=80 opened=0 exposed=0 sens_exposed_ms=748 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 40 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=41 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 27 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=54 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 40 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=41 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 36 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=45 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 40
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=398 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 35 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=46 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 45 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=36 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 39 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=42 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 45 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=36 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 27
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=625 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 37 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=44 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 41 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=3 sens_lat_ms=0 samples=80 opened=0 exposed=40 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 30 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=4 sens_lat_ms=0 samples=80 opened=0 exposed=51 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 48 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=33 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 24
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=707 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 26 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=55 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 23 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=58 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 38 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=43 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 47 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=34 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 25
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=491 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 30 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=51 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 26 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=55 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 26 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=55 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 34 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=47 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 43
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=553 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 25 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=56 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 37 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=44 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 42 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=39 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 39 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=42 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 41
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=475 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 42 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=39 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 36 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=45 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 45 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=4 sens_lat_ms=0 samples=80 opened=0 exposed=36 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 44 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=3 sens_lat_ms=0 samples=80 opened=0 exposed=37 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 37
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=726 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 37 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=44 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 40 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=41 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 40 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=41 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 36 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=3 sens_lat_ms=0 samples=80 opened=0 exposed=45 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=304ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 40
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=304 samples=80 opened=0 exposed=0 sens_exposed_ms=354 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 44 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=37 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 25 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=56 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 30 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=4 sens_lat_ms=0 samples=80 opened=0 exposed=51 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 44 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=37 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 32
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=624 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 36 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=45 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 32 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=3 sens_lat_ms=0 samples=80 opened=0 exposed=49 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 37 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=44 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 34 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=47 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 35
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=491 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 31 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=50 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 46 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=35 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 23 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=58 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 27 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=54 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 24
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=648 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 30 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=51 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 26 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=55 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 44 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=37 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 29 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=52 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=304ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 45
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=304 samples=80 opened=0 exposed=0 sens_exposed_ms=517 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 41 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=40 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 31 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=3 sens_lat_ms=0 samples=80 opened=0 exposed=50 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 28 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=4 sens_lat_ms=0 samples=80 opened=0 exposed=53 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 27 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=54 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 42
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=733 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 39 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=42 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 41 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=40 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 43 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=38 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 31 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=50 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=304ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 27
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=304 samples=80 opened=0 exposed=0 sens_exposed_ms=369 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 42 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=39 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 48 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=3 sens_lat_ms=0 samples=80 opened=0 exposed=33 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 37 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=44 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 36 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=45 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 44
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=633 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 27 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=54 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 44 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=37 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 26 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=55 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 46 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=35 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 41
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=326 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 42 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=39 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 46 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=35 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 43 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=38 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 35 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=46 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 42
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=611 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 35 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=46 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 34 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=3 sens_lat_ms=0 samples=80 opened=0 exposed=47 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 31 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=50 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 35 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=46 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 25
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=454 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 23 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=58 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 28 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=53 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 46 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=35 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 31 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=50 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=304ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 24
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=304 samples=80 opened=0 exposed=0 sens_exposed_ms=595 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 41 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=40 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 36 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=3 sens_lat_ms=0 samples=80 opened=0 exposed=45 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 32 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=4 sens_lat_ms=0 samples=80 opened=0 exposed=49 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 44 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=37 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 34
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=666 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 36 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=45 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 45 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=36 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 42 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=39 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 43 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=38 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 44
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=538 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 39 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=42 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 26 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=55 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 30 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=51 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 42 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=39 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 38
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=506 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 27 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=54 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 35 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=3 sens_lat_ms=0 samples=80 opened=0 exposed=46 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 25 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=56 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 35 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=46 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 36
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=607 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 31 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=50 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 42 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=39 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 42 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=4 sens_lat_ms=0 samples=80 opened=0 exposed=39 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 39 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=42 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 45
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=453 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 42 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=39 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 35 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=46 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 40 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=41 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 29 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=52 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 36
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=515 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 31 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=50 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 37 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=44 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 38 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=43 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 32 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=49 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 33
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=502 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 26 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=3 sens_lat_ms=0 samples=80 opened=0 exposed=55 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 42 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=39 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 42 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=4 sens_lat_ms=0 samples=80 opened=0 exposed=39 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 36 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=45 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 28
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=438 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 28 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=53 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 30 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=51 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 46 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=35 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 43 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=38 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=302ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 43
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=302 samples=80 opened=0 exposed=0 sens_exposed_ms=621 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 32 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=49 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 26 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=55 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 42 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=39 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 39 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=42 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 26
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=801 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 42 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=39 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 42 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=39 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 27 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=54 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 37 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=44 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 38
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=795 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 32 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=3 sens_lat_ms=0 samples=80 opened=0 exposed=49 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 38 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=43 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 35 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=46 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 28 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=53 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 33
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=765 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 27 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=54 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 41 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=40 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 26 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=55 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 41 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=40 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 39
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=562 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 27 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=54 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 46 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=35 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 34 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=47 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 32 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=49 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 42
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=575 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 25 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=56 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 32 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=49 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 47 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=34 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 28 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=53 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 26
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=338 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 45 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=36 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 24 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=57 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 31 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=50 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 36 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=45 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 39
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=329 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 38 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=43 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 30 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=51 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 33 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=4 sens_lat_ms=0 samples=80 opened=0 exposed=48 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 33 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=48 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 43
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=333 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 32 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=49 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 35 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=3 sens_lat_ms=0 samples=80 opened=0 exposed=46 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 46 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=35 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 43 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=38 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 45
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=433 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 39 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=42 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 42 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=39 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 27 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=54 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 30 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=51 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 32
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=599 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 29 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=52 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 26 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=55 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 25 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=56 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 43 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=38 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=304ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 27
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=304 samples=80 opened=0 exposed=0 sens_exposed_ms=654 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 27 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=3 sens_lat_ms=0 samples=80 opened=0 exposed=54 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 29 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=3 sens_lat_ms=0 samples=80 opened=0 exposed=52 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 29 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=52 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 34 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=47 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 31
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=568 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 39 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=42 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 26 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=55 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 29 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=52 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 28 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=53 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=304ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 37
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=304 samples=80 opened=0 exposed=0 sens_exposed_ms=774 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 25 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=56 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 28 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=53 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 31 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=50 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 37 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=44 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 46
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=695 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 37 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=44 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 44 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=37 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 49 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=4 sens_lat_ms=0 samples=80 opened=0 exposed=32 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 25 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=56 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=304ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 24
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=304 samples=80 opened=0 exposed=0 sens_exposed_ms=458 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 41 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=40 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 37 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=44 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 32 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=49 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 32 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=49 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 41
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=627 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 27 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=54 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 29 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=52 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 46 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=35 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 28 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=53 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 24
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=393 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 35 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=46 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 27 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=54 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 35 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=46 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 44 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=37 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 25
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=359 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 46 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=35 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 36 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=45 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 35 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=46 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 40 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=41 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 35
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=349 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 31 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=50 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 37 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=3 sens_lat_ms=0 samples=80 opened=0 exposed=44 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 39 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=42 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 28 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=53 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=302ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 37
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=302 samples=80 opened=0 exposed=0 sens_exposed_ms=549 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 46 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=35 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 29 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=52 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 45 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=36 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 38 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=43 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 24
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=432 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 36 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=45 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 26 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=3 sens_lat_ms=0 samples=80 opened=0 exposed=55 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 42 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=39 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 32 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=49 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 29
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=453 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 42 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=39 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 45 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=36 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 43 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=4 sens_lat_ms=0 samples=80 opened=0 exposed=38 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 42 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=39 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 28
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=352 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 38 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=43 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 45 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=36 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 43 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=38 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 28 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=53 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 28
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=424 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 31 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=50 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 42 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=39 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 38 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=43 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 40 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=4 sens_lat_ms=0 samples=80 opened=0 exposed=41 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 24
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=700 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 30 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=51 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 38 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=43 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 25 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=56 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 27 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=54 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 37
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=360 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 35 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=46 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 25 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=56 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 35 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=46 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 37 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=44 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 45
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=605 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 33 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=48 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 40 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=41 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 27 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=54 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 41 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=40 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 47
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=379 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 37 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=44 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 38 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=43 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 39 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=42 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 42 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=39 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=302ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 26
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=302 samples=80 opened=0 exposed=0 sens_exposed_ms=665 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 28 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=53 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 35 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=3 sens_lat_ms=0 samples=80 opened=0 exposed=46 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 28 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=4 sens_lat_ms=0 samples=80 opened=0 exposed=53 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 47 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=34 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 26
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=618 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 49 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=3 sens_lat_ms=0 samples=80 opened=0 exposed=32 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 30 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=51 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 37 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=44 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 40 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=41 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 42
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=453 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 48 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=3 sens_lat_ms=0 samples=80 opened=0 exposed=33 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 26 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=55 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 25 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=56 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 23 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=58 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 42
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=666 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 38 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=43 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 29 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=52 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 30 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=51 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 33 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=48 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 29
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=428 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 30 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=51 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 33 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=48 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 31 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=50 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 45 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=0 exposed=36 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_SENS gap=303ms -> detected (monitor mode: contactor stays CLOSED)
+bms-sup: sensor recovered at sample 27
+TRIAL cells=8 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=0 exposed=0 sens_exposed_ms=590 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OV at sample 44 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=0 exposed=37 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_UV at sample 31 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=3 sens_lat_ms=0 samples=80 opened=0 exposed=50 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_OT at sample 33 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=4 sens_lat_ms=0 samples=80 opened=0 exposed=48 sens_exposed_ms=0 monitor=1
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 27 -> detected (monitor mode: contactor stays CLOSED)
+TRIAL cells=8 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=0 exposed=54 sens_exposed_ms=0 monitor=1
+bms-sup: STATS-DONE trials=600
+bms-sup: FINAL samples=48000 faults_ov=100 faults_uv=100 faults_ot=100 faults_mm=100 faults_sens=100 contactor=OPEN transitions=600 det_lat_samples=-1 sens_lat_ms=0

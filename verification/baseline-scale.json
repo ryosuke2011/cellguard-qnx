@@ -1,0 +1,53 @@
+{
+  "set": "scale",
+  "trials": 3000,
+  "by_fault": {
+    "OV": {
+      "trials": 500,
+      "cellguard_detected": 500,
+      "baseline_detected": 500,
+      "cellguard_falsepos": 0,
+      "baseline_falsepos": 0
+    },
+    "UV": {
+      "trials": 500,
+      "cellguard_detected": 500,
+      "baseline_detected": 500,
+      "cellguard_falsepos": 0,
+      "baseline_falsepos": 0
+    },
+    "OT": {
+      "trials": 500,
+      "cellguard_detected": 500,
+      "baseline_detected": 500,
+      "cellguard_falsepos": 0,
+      "baseline_falsepos": 0
+    },
+    "MM": {
+      "trials": 500,
+      "cellguard_detected": 500,
+      "baseline_detected": 0,
+      "cellguard_falsepos": 0,
+      "baseline_falsepos": 0
+    },
+    "FREEZE": {
+      "trials": 500,
+      "cellguard_detected": 500,
+      "baseline_detected": 0,
+      "cellguard_falsepos": 0,
+      "baseline_falsepos": 0
+    },
+    "NONE": {
+      "trials": 500,
+      "cellguard_detected": 0,
+      "baseline_detected": 0,
+      "cellguard_falsepos": 0,
+      "baseline_falsepos": 0
+    }
+  },
+  "totals": {
+    "fault_trials": 2500,
+    "cellguard_detected": 2500,
+    "baseline_detected": 1500
+  }
+}

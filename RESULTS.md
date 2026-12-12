@@ -1,6 +1,8 @@
 # CellGuard BMS Supervisor - verification results
 # (2026-12-11, QNX 8.0 QEMU x86_64 guest, via QNX Forge: all 14 checks PASS;
-#  2026-12-12 brush-up: 3,000-trial scale run - see the last section)
+#  2026-12-12 brush-up: 3,000-trial scale run;
+#  2026-12-13: held-out evaluation, monitor/enforce A/B and the
+#  threshold-only baseline - see the last three sections)
 
 ## Scripted scenarios
 
@@ -163,3 +165,159 @@ produced a single fault counter of any rule.** Together with
 the classic batch, 500/500 no-fault trials graded completely
 clean - the healthy-but-degraded pack stays inside its
 envelope and the supervisor never trips on it.
+
+## Held-out evaluation (2026-12-13, pre-registered)
+
+The campaigns above were development evidence: their results
+were visible while the code was being written. This section
+is a separate, pre-registered **held-out evaluation**
+(protocol: `verification/heldout-protocol.md`, committed
+before the run). The supervisor was frozen at commit 962b314
+- enforce-mode rules, thresholds and grading identical to the
+code that produced the numbers above; the only change is the
+A/B instrumentation described below. The evaluation seed
+ranges (classic 20000-21499, condition 30000-31499) had never
+been run in any form. Before the evaluation, the canonical
+guest-test.sh suite was re-run on the frozen binaries as a
+regression gate: **14/14 checks PASS**
+(`verification/guest-test-2026-12-13.log`).
+
+**Result: 2,500 fault trials, 2,500 detected (100%); 0
+false-positive trials in 3,000.** There were no misses, so
+the protocol's miss-publication rule has nothing to list.
+
+| Fault | Trials | Detected | Detection latency (samples): p50 / p95 / max / mean |
+|---|---|---|---|
+| OV | 500 | 500 | 0 / 3 / 3 / 0.90 |
+| UV | 500 | 500 | 0 / 3 / 3 / 0.85 |
+| OT | 500 | 500 | 0 / 4 / 4 / 1.09 |
+| MM | 500 | 500 | 1 / 4 / 4 / 1.14 |
+| FREEZE | 500 | 500 | wall clock: p50 303 ms, p95 303 ms, max 313 ms, mean 302.99 ms |
+| NONE | 500 | 0 faults (correct) | - |
+
+Step vs ramp (value faults, 2,000 trials): step faults were
+detected at latency **0 in 991 of 991 trials**; ramps
+1,009/1,009, mean 1.97 samples, max 4 - the same shape as the
+development scale run, on unseen seeds. Per batch: classic
+1,250/1,250 and condition 1,250/1,250, each covering every
+fault type 250 times, 0 false positives in both. Per ambient
+(condition batch): -10 C 297/297, 0 C 331/331, 25 C 309/309,
+40 C 313/313 fault trials detected, 0 false positives. All
+250 NONE trials of the condition batch carried a degraded
+cell (189 also carried sensor noise); none produced a single
+fault counter.
+
+Raw logs: `verification/heldout-gen1.log`,
+`heldout-gen2.log`, `heldout-gen3.log` (TRUTH) and
+`heldout-sup.log`, `heldout-sup2.log` (TRIAL); aggregation by
+`tools/analyze_heldout.py` into
+`verification/heldout-results.json` (the join validates
+pack size and per-rule counters on every one of the 3,000
+trials and asserts the totals above).
+
+### Operational incidents (recorded under the protocol)
+
+Three failures occurred around this evaluation; none produced
+a published trial result, and they are recorded here rather
+than edited out:
+
+1. First driver attempt: the shared guest was down (serial
+   socket absent). Zero trials produced.
+2. Second attempt: commands reached the guest's boot shell
+   before its disk was mounted and failed. Zero trials
+   produced. The driver was rewritten to probe for a
+   functional guest (mkdir on the guest disk), not just a
+   shell prompt.
+3. The evaluation run itself: batch 1 completed (1,500/1,500
+   TRUTH, verified). Batch 2's generator had been started in
+   the guest shell's foreground (the supervisor, started
+   with nohup, was unaffected); when the driver's blocking
+   console read timed out at 1,500 s and the console
+   disconnected, the foreground generator was killed, after
+   929 TRUTH lines of which 928 trials had been graded.
+   Completion rule, decided from those counts only - before
+   any per-trial result of batch 2 was inspected: **no seed
+   is evaluated twice and no grade is discarded.** The 928
+   graded trials stand as session 1; the never-graded
+   remainder (seeds 30928-31499, 572 trials; seed 30928's
+   TRUTH had been printed but its trial was interrupted
+   mid-stream and produced no grade) was run once, in a
+   fresh supervisor session, with the generator under nohup
+   and progress polled. Batch 2 is therefore 928 + 572 =
+   1,500 distinct held-out scenarios, each graded exactly
+   once. All later runs in this project background the
+   generator.
+
+## A/B: monitor vs enforce (2026-12-13)
+
+What does the contactor action itself add? 600 classic
+trials (seeds 40000-40599, 8 cells) were streamed twice -
+identical generator streams (the analysis asserts the two
+TRUTH streams are identical) - once to the supervisor in its
+shipped **enforce** configuration and once in **monitor**
+mode: same rules, same grading, but a fault never opens the
+contactor. Per-trial exposure is reported by the supervisor
+itself (TRIAL fields `opened`, `exposed`,
+`sens_exposed_ms`; instrumentation commit 962b314).
+
+Detection is identical in the two modes - 500/500 fault
+trials, 0 false positives - because detection is not what
+differs. What differs is what the pack is exposed to:
+
+| Fault | Trials | Detected (both modes) | Contactor opened: enforce / monitor | Out-of-envelope samples delivered while contactor CLOSED, per trial (mean): enforce / monitor |
+|---|---|---|---|---|
+| OV | 100 | 100 | 100 / 0 | 1.0 / 45.11 |
+| UV | 100 | 100 | 100 / 0 | 1.0 / 45.85 |
+| OT | 100 | 100 | 100 / 0 | 1.0 / 45.46 |
+| MM | 100 | 100 | 100 / 0 | 1.0 / 45.35 |
+| FREEZE | 100 | 100 | 100 / 0 | silence borne by a closed contactor: 303.6 ms mean (max 329) / 543.6 ms mean (max 801) |
+| NONE | 100 | 0 (correct) | 0 / 0 | - |
+
+Totals over the 400 value-fault trials: **400 exposed bad
+samples under enforce vs 18,177 under monitor.** Under
+enforce the count is exactly 1 per trial - the sample that
+trips the rule is processed while the contactor is still
+closed, and the contactor opens on that same sample. Under
+monitor the fault value keeps being delivered for the rest
+of the 80-sample trial. For FREEZE, enforce opens the
+contactor at detection (~303 ms into the silence); monitor
+detects at the same moment but the pack stays connected
+through the whole generator hold (up to 801 ms) - and never
+opens at all. A detector that only logs is not a supervisor;
+this is the measured difference.
+
+Raw logs: `verification/ab-gen.log`, `ab-gen2.log` (TRUTH,
+asserted identical), `ab-enforce-sup.log`,
+`ab-monitor-sup.log` (TRIAL); aggregation in
+`verification/heldout-results.json` (same analysis run).
+
+## Threshold-only baseline (recomputed, both campaigns)
+
+Baseline, as defined in the protocol: a supervisor with only
+the three value thresholds (cell OV > 4.25 V, UV < 2.80 V,
+OT > 60 C) - no pack-plausibility rule, no sensor-timeout
+rule, no contactor. Its verdicts are recomputed from the
+same TRIAL logs (`tools/analyze_baseline.py`; a trial counts
+as baseline-detected iff the corresponding threshold counter
+fired), so the comparison is on identical input:
+
+| Fault | Trials | CellGuard | Baseline | Trials | CellGuard | Baseline |
+|---|---|---|---|---|---|---|
+| | **scale run (development)** | | | **held-out evaluation** | | |
+| OV | 500 | 500 | 500 | 500 | 500 | 500 |
+| UV | 500 | 500 | 500 | 500 | 500 | 500 |
+| OT | 500 | 500 | 500 | 500 | 500 | 500 |
+| MM | 500 | 500 | **0** | 500 | 500 | **0** |
+| FREEZE | 500 | 500 | **0** | 500 | 500 | **0** |
+| NONE false positives | 500 | 0 | 0 | 500 | 0 | 0 |
+| **all fault trials** | **2,500** | **2,500** | **1,500** | **2,500** | **2,500** | **1,500** |
+
+Stated plainly: on the three value thresholds the baseline
+is exactly as good as CellGuard - they are the same
+thresholds, firing on the same samples. Everything above
+60% comes from the two rules a threshold-only design does
+not have (pack plausibility and sensor timeout), and the
+baseline has no contactor action at all, which the A/B above
+quantifies. The comparison tables are in
+`verification/baseline-scale.json` and
+`verification/baseline-heldout.json`.

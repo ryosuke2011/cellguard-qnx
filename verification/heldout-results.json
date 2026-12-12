@@ -1,0 +1,271 @@
+{
+  "heldout": {
+    "trials": 3000,
+    "by_fault": {
+      "OV": {
+        "trials": 500,
+        "detected": 500,
+        "falsepos": 0,
+        "missed_seeds": [],
+        "det_lat_samples": {
+          "n": 500,
+          "min": 0,
+          "p50": 0,
+          "p95": 3,
+          "p99": 3,
+          "max": 3,
+          "mean": 0.9
+        }
+      },
+      "UV": {
+        "trials": 500,
+        "detected": 500,
+        "falsepos": 0,
+        "missed_seeds": [],
+        "det_lat_samples": {
+          "n": 500,
+          "min": 0,
+          "p50": 0,
+          "p95": 3,
+          "p99": 3,
+          "max": 3,
+          "mean": 0.85
+        }
+      },
+      "OT": {
+        "trials": 500,
+        "detected": 500,
+        "falsepos": 0,
+        "missed_seeds": [],
+        "det_lat_samples": {
+          "n": 500,
+          "min": 0,
+          "p50": 0,
+          "p95": 4,
+          "p99": 4,
+          "max": 4,
+          "mean": 1.09
+        }
+      },
+      "MM": {
+        "trials": 500,
+        "detected": 500,
+        "falsepos": 0,
+        "missed_seeds": [],
+        "det_lat_samples": {
+          "n": 500,
+          "min": 0,
+          "p50": 1,
+          "p95": 4,
+          "p99": 4,
+          "max": 4,
+          "mean": 1.14
+        }
+      },
+      "FREEZE": {
+        "trials": 500,
+        "detected": 500,
+        "falsepos": 0,
+        "missed_seeds": [],
+        "sens_lat_ms": {
+          "n": 500,
+          "min": 302,
+          "p50": 303,
+          "p95": 303,
+          "p99": 306,
+          "max": 313,
+          "mean": 302.99
+        }
+      },
+      "NONE": {
+        "trials": 500,
+        "detected": 0,
+        "falsepos": 0,
+        "missed_seeds": []
+      }
+    },
+    "step_ramp": {
+      "step": {
+        "trials": 991,
+        "detected": 991,
+        "det_lat_samples": {
+          "n": 991,
+          "min": 0,
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "max": 0,
+          "mean": 0.0
+        }
+      },
+      "ramp": {
+        "trials": 1009,
+        "detected": 1009,
+        "det_lat_samples": {
+          "n": 1009,
+          "min": 0,
+          "p50": 2,
+          "p95": 4,
+          "p99": 4,
+          "max": 4,
+          "mean": 1.97
+        }
+      }
+    },
+    "by_batch": {
+      "classic_8cell": {
+        "trials": 1500,
+        "fault_trials": 1250,
+        "detected": 1250,
+        "falsepos": 0
+      },
+      "condition_16cell": {
+        "trials": 1500,
+        "fault_trials": 1250,
+        "detected": 1250,
+        "falsepos": 0
+      }
+    },
+    "by_ambient": {
+      "-10": {
+        "trials": 355,
+        "fault_trials": 297,
+        "fault_detected": 297,
+        "falsepos": 0
+      },
+      "0": {
+        "trials": 389,
+        "fault_trials": 331,
+        "fault_detected": 331,
+        "falsepos": 0
+      },
+      "25": {
+        "trials": 377,
+        "fault_trials": 309,
+        "fault_detected": 309,
+        "falsepos": 0
+      },
+      "40": {
+        "trials": 379,
+        "fault_trials": 313,
+        "fault_detected": 313,
+        "falsepos": 0
+      }
+    },
+    "none_condition_trials": {
+      "trials": 250,
+      "with_degraded_cell": 250,
+      "with_noise": 189,
+      "any_fault_counter": 0
+    },
+    "total_detected": 2500,
+    "total_fault_trials": 2500,
+    "total_falsepos": 0
+  },
+  "ab": {
+    "trials_per_mode": 600,
+    "by_fault": {
+      "OV": {
+        "trials": 100,
+        "detected_enforce": 100,
+        "detected_monitor": 100,
+        "opened_enforce": 100,
+        "opened_monitor": 0,
+        "exposed_enforce": {
+          "total": 100,
+          "mean": 1.0
+        },
+        "exposed_monitor": {
+          "total": 4511,
+          "mean": 45.11
+        }
+      },
+      "UV": {
+        "trials": 100,
+        "detected_enforce": 100,
+        "detected_monitor": 100,
+        "opened_enforce": 100,
+        "opened_monitor": 0,
+        "exposed_enforce": {
+          "total": 100,
+          "mean": 1.0
+        },
+        "exposed_monitor": {
+          "total": 4585,
+          "mean": 45.85
+        }
+      },
+      "OT": {
+        "trials": 100,
+        "detected_enforce": 100,
+        "detected_monitor": 100,
+        "opened_enforce": 100,
+        "opened_monitor": 0,
+        "exposed_enforce": {
+          "total": 100,
+          "mean": 1.0
+        },
+        "exposed_monitor": {
+          "total": 4546,
+          "mean": 45.46
+        }
+      },
+      "MM": {
+        "trials": 100,
+        "detected_enforce": 100,
+        "detected_monitor": 100,
+        "opened_enforce": 100,
+        "opened_monitor": 0,
+        "exposed_enforce": {
+          "total": 100,
+          "mean": 1.0
+        },
+        "exposed_monitor": {
+          "total": 4535,
+          "mean": 45.35
+        }
+      },
+      "FREEZE": {
+        "trials": 100,
+        "detected_enforce": 100,
+        "detected_monitor": 100,
+        "opened_enforce": 100,
+        "opened_monitor": 0,
+        "sens_exposed_enforce_ms": {
+          "n": 100,
+          "min": 302,
+          "p50": 303,
+          "p95": 304,
+          "p99": 319,
+          "max": 329,
+          "mean": 303.59
+        },
+        "sens_exposed_monitor_ms": {
+          "n": 100,
+          "min": 309,
+          "p50": 550,
+          "p95": 768,
+          "p99": 795,
+          "max": 801,
+          "mean": 543.63
+        }
+      },
+      "NONE": {
+        "trials": 100,
+        "detected_enforce": 0,
+        "detected_monitor": 0,
+        "opened_enforce": 0,
+        "opened_monitor": 0
+      }
+    },
+    "total_exposed_enforce": 400,
+    "total_exposed_monitor": 18177,
+    "total_opened_enforce": 500,
+    "total_opened_monitor": 0
+  },
+  "incidents": [
+    "driver attempt 1: guest was down (serial socket absent); zero trials produced",
+    "driver attempt 2: commands reached the guest boot shell before the disk was mounted; zero trials produced; driver rewritten with a functional readiness probe",
+    "evaluation run: batch 2's foreground generator was killed by a serial-console disconnect after 929 TRUTH lines (928 trials graded); the remaining seeds 30928-31499 were run once in a fresh session (generator under nohup). No seed was evaluated twice and no grade was discarded; the completion decision was taken from counts only, before any per-trial result was inspected"
+  ]
+}

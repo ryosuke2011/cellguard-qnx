@@ -39,7 +39,12 @@ consecutive clean samples.
   982 trials** (RESULTS.md "Re-analysis"). Ramp faults were
   detected on the first sample actually out of envelope
   (latency equals the ramp's own crossing time, max 4
-  samples, 1,018/1,018 detected).
+  samples, 1,018/1,018 detected). Held-out evaluation
+  (pre-registered, unseen seeds, frozen supervisor): step
+  faults again latency 0 in **991 of 991 trials**, ramps
+  1,009/1,009 with max 4 samples, and 2,500/2,500 fault
+  trials detected overall (RESULTS.md "Held-out
+  evaluation").
 
 ### SC-2 - Sensor silence disconnects the pack within a bounded time
 
@@ -70,7 +75,12 @@ consecutive clean samples.
   none produced a single fault counter of any rule.
   Detection stayed 100% at every ambient temperature
   (-10/0/25/40 C), so the margin is not bought by
-  desensitising the rules in the cold or the heat.
+  desensitising the rules in the cold or the heat. The
+  held-out evaluation repeated this on unseen seeds: 0
+  false positives in another 3,000 trials, including 250
+  no-fault condition trials that all carried a degraded cell
+  (189 also carried sensor noise), and 100% detection at
+  every ambient (RESULTS.md "Held-out evaluation").
 
 ### SC-4 - Recovery cannot flap
 
@@ -113,7 +123,54 @@ consecutive clean samples.
   recount all 3,000 trials from the raw logs with
   `tools/analyze_scale.py`; it re-derives every published
   aggregate and aborts on any mismatch (run 2026-12-13:
-  full match).
+  full match). The held-out campaign is auditable the same
+  way (`tools/analyze_heldout.py`,
+  `verification/heldout-results.json`), including its
+  operational incidents: batch 2 was completed across two
+  supervisor sessions after a console disconnect killed its
+  first generator, and that composition - 928 + 572 trials,
+  no seed graded twice, no grade discarded - is disclosed
+  in RESULTS.md, not smoothed over.
+
+### SC-7 - Detection without disconnection is not the safety function
+
+- Mechanism: the rules and the contactor live in the same
+  process on purpose: the sample that trips a rule opens
+  the contactor in the same processing step. A monitor-only
+  variant of the supervisor (same code, `monitor` flag)
+  evaluates and grades identically but never opens the
+  contactor - it exists to measure what the action adds.
+- Evidence: A/B on identical streams (600 trials, seeds
+  40000-40599; RESULTS.md "A/B: monitor vs enforce").
+  Detection was identical in both modes (500/500 fault
+  trials). Under enforce, out-of-envelope samples delivered
+  while the contactor was still closed totalled exactly
+  **400 - one per value-fault trial**, the tripping sample
+  itself. Under monitor the same streams delivered
+  **18,177** (mean ~45 per trial, the rest of each 80-sample
+  trial). For sensor silence, enforce opened at detection
+  (mean 303.6 ms of silence borne); monitor left the pack
+  connected through the whole hold (mean 543.6 ms, max
+  801 ms) and never opened at all.
+
+## Evaluation discipline
+
+The thresholds in this document are design values, present
+unchanged in the repository's initial commit; no supervisor
+parameter has ever been adjusted in response to a campaign's
+results (the one defect a campaign produced was in the test
+harness, fixed at protocol level - SC-5). The campaigns
+behind SC-1 to SC-3 were nevertheless run during
+development, so a separate held-out evaluation was
+pre-registered (`verification/heldout-protocol.md`,
+committed before the run): unseen seed ranges, a frozen
+supervisor, a single execution, and full publication -
+2,500/2,500 detected, 0 false positives, with the
+operational incidents of the run disclosed alongside
+(RESULTS.md "Held-out evaluation"). A post-hoc split of the
+development logs into "tuning" and "evaluation" halves was
+considered and rejected: a split chosen after the results
+are known is not a held-out set.
 
 ## Assumptions and limits
 
@@ -125,12 +182,12 @@ consecutive clean samples.
 - **QEMU guest.** Timing evidence (notably the FREEZE wall
   clock) was measured on a QNX 8.0 QEMU x86_64 guest, not on
   automotive hardware.
-- **Burst pace in the scale run.** The 3,000-trial campaign
-  ran at a 2 ms burst pace; per-sample logic is
-  pacing-independent, and the FREEZE hold is wall-clock in
-  the generator in both modes, but the canonical 50 Hz suite
-  (59 trials, 49/49) is the pacing-realistic evidence and is
-  the one gated by Forge.
+- **Burst pace in the large campaigns.** The scale run and
+  the held-out evaluation ran at a 2 ms burst pace;
+  per-sample logic is pacing-independent, and the FREEZE
+  hold is wall-clock in the generator in both modes, but
+  the canonical 50 Hz suite (59 trials, 49/49) is the
+  pacing-realistic evidence and is the one gated by Forge.
 - **Design-value thresholds.** The five thresholds are
   engineering design values for this prototype. No claim of
   ISO 26262 (or any standard) compliance is made; a

@@ -23,6 +23,20 @@ trials** (adding ambient-temperature, degraded-cell and
 sensor-noise axes): **2,500/2,500 fault trials detected,
 zero false positives in 3,000** - see RESULTS.md "Scale run".
 
+Those campaigns ran during development, so a separate
+**held-out evaluation** was pre-registered
+(`verification/heldout-protocol.md`, committed before the
+run) and executed once on 3,000 scenarios whose seed ranges
+had never been run: **2,500/2,500 detected, zero false
+positives** again - with the run's operational incidents
+disclosed in RESULTS.md, not edited out. A monitor/enforce
+A/B on identical streams measures what the contactor action
+itself adds (400 vs 18,177 out-of-envelope samples delivered
+to a closed contactor), and a threshold-only baseline
+recomputed from the same logs detects 1,500/2,500 - it has
+no plausibility rule, no sensor-timeout rule and no
+contactor. See RESULTS.md, last three sections.
+
 A 2026-12-13 re-analysis of the committed raw logs
 (`tools/analyze_scale.py`, cross-checked against every
 published aggregate) adds the step/ramp split the headline
@@ -89,6 +103,24 @@ samples - no flapping, no instant recovery.
   the pack's safety state never depends on the health of the
   process being supervised.
 
+## Evidence of QNX use
+
+Each QNX mechanism the design leans on, and the source file
+that uses it:
+
+| QNX area | API / mechanism | Where |
+|----------|-----------------|-------|
+| Synchronous message passing | `MsgSend` (sensor), `MsgReceive` / `MsgReply` (supervisor) - every sample is a kernel-copied message; there is no shared memory and no queue of unchecked samples | [src/bms_gen.c](src/bms_gen.c), [src/bms_sup.c](src/bms_sup.c) |
+| Name space | `name_attach` registers the supervisor as `bms_sup`; the sensor finds it with `name_open` | [src/bms_sup.c](src/bms_sup.c), [src/bms_gen.c](src/bms_gen.c) |
+| Receive timeout | `TimerTimeout(CLOCK_MONOTONIC, _NTO_TIMEOUT_RECEIVE, 100 ms)` bounds every `MsgReceive`, so silence is an observable event, not a hang | [src/bms_sup.c](src/bms_sup.c) |
+| Monotonic time | `clock_gettime(CLOCK_MONOTONIC)` measures the inter-sample gap against the 250 ms sensor-timeout rule | [src/bms_sup.c](src/bms_sup.c) |
+| Process isolation | Two processes, no shared state; the contactor state machine exists only in the supervisor, and a corrupt sensor can only send samples - each of which is checked | [src/bms_sup.c](src/bms_sup.c), [src/bms_gen.c](src/bms_gen.c) |
+| Application protocol | Sample / END / QUIT message types; the injection marker travels inside the sample message, so ground truth is part of the protocol | [src/bms.h](src/bms.h) |
+
+Verification runs on a QNX 8.0 (x86_64) QEMU guest through
+QNX Forge (forge-report/, 14/14 checks PASS, binaries pinned
+by SHA-256).
+
 ## The safety case
 
 `SAFETY-CASE.md` states the safety claims one by one - a
@@ -99,6 +131,32 @@ is never disconnected; recovery cannot flap - and maps each
 claim to the mechanism that enforces it and the measured
 evidence behind it, with the limits (synthetic cell model,
 QEMU guest, no HIL) stated in the same document.
+
+## How AI was used
+
+- **Specified and decided by the human entrant:** the
+  problem and the safe state (contactor open); the five
+  rules and their design-value thresholds; the contactor
+  state machine (20 consecutive clean samples, no instant
+  recovery); the verification approach - the injection
+  marker as ground truth inside the protocol, campaigns
+  graded by the supervisor against that marker; and the
+  evaluation discipline, including the pre-registered
+  held-out protocol (verification/heldout-protocol.md).
+  The human reviewed the measured results and decided what
+  is published, including the limits.
+- **Written by an AI coding assistant (Claude, Anthropic),
+  under that direction:** the C implementation of the
+  generator and supervisor, the test harnesses and analysis
+  tools (guest-test.sh, tests/run_scale.py,
+  tests/run_heldout.py, tools/), and the documentation.
+- Every number in this repository was measured on the QNX
+  guest or recomputed from the committed guest logs - the
+  raw TRUTH/TRIAL logs are in verification/, and the
+  analysis tools abort if a recomputation disagrees with a
+  published aggregate. Nothing is reported without a log
+  behind it, and the failures and limits are published as
+  measured, not edited out.
 
 ## Verify it yourself
 
@@ -113,5 +171,13 @@ QEMU guest, no HIL) stated in the same document.
   it aborts if any aggregate disagrees with
   verification/scale-results.json. `tools/plot_scale.py`
   regenerates the chart above from the same data.
+- Recount the held-out evaluation and the A/B:
+  `tools/analyze_heldout.py` joins the heldout-*.log and
+  ab-*.log raw logs (validating every trial's counters
+  against ground truth, and asserting the two A/B TRUTH
+  streams are identical) into
+  verification/heldout-results.json;
+  `tools/analyze_baseline.py scale|heldout` recomputes the
+  threshold-only baseline from the same logs.
 - Evidence: RESULTS.md. Design: DESIGN.md. Safety case:
   SAFETY-CASE.md. A browsable summary is in dashboard/.
