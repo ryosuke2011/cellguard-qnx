@@ -1,0 +1,122 @@
+{
+  "project": "qnx-bms",
+  "started": "2026-12-11T20:21:32+0000",
+  "stages": {
+    "build": {
+      "ok": true,
+      "rc": 0,
+      "seconds": 0.09,
+      "log_tail": [
+        "make: Entering directory '/home/hatch/workspace/hackathon-relate/qnx-bms'",
+        "make: Nothing to be done for 'all'.",
+        "make: Leaving directory '/home/hatch/workspace/hackathon-relate/qnx-bms'"
+      ],
+      "artifacts": [
+        {
+          "file": "build/bms-gen",
+          "size": 17912,
+          "sha256": "1f684e0c65996612a221438fafd01ca3f1f403d7314ce86c41f58e38a106243e"
+        },
+        {
+          "file": "build/bms-sup",
+          "size": 13768,
+          "sha256": "ef36d739e8bcb0abaacce1587c63c450d79629f48c70559308a242e8dfd1f617"
+        }
+      ]
+    },
+    "boot": {
+      "ok": true,
+      "reused": true,
+      "seconds": 0.0
+    },
+    "deploy": {
+      "ok": true,
+      "files": [
+        "build/bms-gen",
+        "build/bms-sup",
+        "guest-test.sh"
+      ]
+    },
+    "test": {
+      "ok": true,
+      "seconds": 162.94,
+      "results": [
+        {
+          "name": "normal-closed-no-faults",
+          "result": "PASS"
+        },
+        {
+          "name": "overvolt-detected",
+          "result": "PASS"
+        },
+        {
+          "name": "overvolt-contactor-open",
+          "result": "PASS"
+        },
+        {
+          "name": "undervolt-detected",
+          "result": "PASS"
+        },
+        {
+          "name": "undervolt-contactor-open",
+          "result": "PASS"
+        },
+        {
+          "name": "overtemp-detected",
+          "result": "PASS"
+        },
+        {
+          "name": "freeze-failsafe",
+          "result": "PASS"
+        },
+        {
+          "name": "freeze-recovery-reclose",
+          "result": "PASS"
+        },
+        {
+          "name": "mismatch-detected",
+          "result": "PASS"
+        },
+        {
+          "name": "stats-trial-count-match",
+          "result": "PASS"
+        },
+        {
+          "name": "stats-4cell-detection-complete",
+          "result": "PASS"
+        },
+        {
+          "name": "stats-4cell-no-false-positives",
+          "result": "PASS"
+        },
+        {
+          "name": "stats-16cell-detection-complete",
+          "result": "PASS"
+        },
+        {
+          "name": "stats-16cell-no-false-positives",
+          "result": "PASS"
+        }
+      ],
+      "transcript_tail": [
+        "STATS-TYPE cells=4 fault=FREEZE trials=4 detected=4",
+        "STATS-TYPE cells=4 fault=MM trials=4 detected=4",
+        "STATS-TYPE cells=4 fault=UV trials=4 detected=4",
+        "FORGE-RESULT: PASS stats-4cell-detection-complete",
+        "FORGE-RESULT: PASS stats-4cell-no-false-positives",
+        "STATS cells=16 trials=35 fault_trials=29 detected=29 missed=0 falsepos_trials=0 det_lat_samples[min=0 mean=0.70 max=2] freeze_sens_lat_ms[min=302 mean=302.50 max=303]",
+        "STATS-TYPE cells=16 fault=NONE trials=6 detected=0",
+        "STATS-TYPE cells=16 fault=OV trials=5 detected=5",
+        "STATS-TYPE cells=16 fault=OT trials=6 detected=6",
+        "STATS-TYPE cells=16 fault=FREEZE trials=6 detected=6",
+        "STATS-TYPE cells=16 fault=MM trials=6 detected=6",
+        "STATS-TYPE cells=16 fault=UV trials=6 detected=6",
+        "FORGE-RESULT: PASS stats-16cell-detection-complete",
+        "FORGE-RESULT: PASS stats-16cell-no-false-positives",
+        "FORGE-END-TEST rc=0"
+      ]
+    }
+  },
+  "verdict": "PASS",
+  "note": "all stages passed"
+}

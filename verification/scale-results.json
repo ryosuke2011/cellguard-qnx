@@ -1,0 +1,115 @@
+{
+  "total_trials": 3000,
+  "by_fault": {
+    "OV": {
+      "trials": 500,
+      "detected": 500,
+      "falsepos": 0
+    },
+    "UV": {
+      "trials": 500,
+      "detected": 500,
+      "falsepos": 0
+    },
+    "OT": {
+      "trials": 500,
+      "detected": 500,
+      "falsepos": 0
+    },
+    "MM": {
+      "trials": 500,
+      "detected": 500,
+      "falsepos": 0
+    },
+    "FREEZE": {
+      "trials": 500,
+      "detected": 500,
+      "falsepos": 0
+    },
+    "NONE": {
+      "trials": 500,
+      "detected": 0,
+      "falsepos": 0
+    }
+  },
+  "by_ambient": {
+    "-10": {
+      "trials": 370,
+      "fault_trials": 302,
+      "fault_detected": 302,
+      "falsepos": 0
+    },
+    "0": {
+      "trials": 393,
+      "fault_trials": 339,
+      "fault_detected": 339,
+      "falsepos": 0
+    },
+    "25": {
+      "trials": 358,
+      "fault_trials": 299,
+      "fault_detected": 299,
+      "falsepos": 0
+    },
+    "40": {
+      "trials": 379,
+      "fault_trials": 310,
+      "fault_detected": 310,
+      "falsepos": 0
+    }
+  },
+  "det_lat_samples": {
+    "OV": {
+      "n": 500,
+      "min": 0,
+      "p50": 0,
+      "p95": 3,
+      "p99": 3,
+      "max": 3,
+      "mean": 0.81
+    },
+    "UV": {
+      "n": 500,
+      "min": 0,
+      "p50": 0,
+      "p95": 3,
+      "p99": 3,
+      "max": 3,
+      "mean": 0.87
+    },
+    "OT": {
+      "n": 500,
+      "min": 0,
+      "p50": 1,
+      "p95": 4,
+      "p99": 4,
+      "max": 4,
+      "mean": 1.18
+    },
+    "MM": {
+      "n": 500,
+      "min": 0,
+      "p50": 1,
+      "p95": 4,
+      "p99": 4,
+      "max": 4,
+      "mean": 1.09
+    }
+  },
+  "sens_lat_ms": {
+    "n": 500,
+    "min": 302,
+    "p50": 303,
+    "p95": 303,
+    "p99": 305,
+    "max": 315,
+    "mean": 302.93
+  },
+  "falsepos_trials": 0,
+  "mode1_classic_8cell": {
+    "trials": 1500
+  },
+  "mode2_condition_16cell": {
+    "trials": 1500
+  }
+}
