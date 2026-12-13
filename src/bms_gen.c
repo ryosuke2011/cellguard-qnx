@@ -33,6 +33,10 @@
  *                                 the target channel) after.
  *   bms_gen liars <seed0> <count> <ncells> [pace_ms]
  *                                 Batch form of liar.
+ *   bms_gen replay <file> [pace_ms]
+ *                                 Play back a real-data replay file
+ *                                 (tools/prepare_realdata.py;
+ *                                 verification/realdata-protocol.md).
  *   bms_gen quit                  Tell a stats-mode supervisor to exit.
  */
 #include <stdio.h>
@@ -350,6 +354,104 @@ static int run_trials(int seed0, int count, int ncells, int pace_ms, int mode2) 
     return 0;
 }
 
+/* ---------------- real-data replay ------------------------------
+ * bms_gen replay <file> [pace_ms]
+ * Plays back a replay file produced by tools/prepare_realdata.py
+ * (verification/realdata-protocol.md). Each TRIALHDR line carries
+ * the ground truth for one trial (fault code, injection sample,
+ * parameters, source cycles); the sample lines that follow are
+ * the reported cell voltages, two temperatures and pack_v,
+ * precomputed by the adapter from measured NASA PCoE traces.
+ * The player prints the TRUTH line, streams the samples (setting
+ * the injection marker on the injection sample and inserting the
+ * FREEZE silence before it), prints LIARDEV for DRIFT/STUCK
+ * trials (the realised deviation, computed by the adapter from
+ * the same true/reported series it wrote), and sends END -
+ * exactly the contract the synthetic generators use. The
+ * supervisor is unchanged. */
+static const char *hdr_val(const char *line, const char *key) {
+    static char buf[256];
+    char pat[64];
+    snprintf(pat, sizeof pat, " %s=", key);
+    const char *p = strstr(line, pat);
+    if (!p) return "";
+    p += strlen(pat);
+    size_t n = strcspn(p, " \n\r");
+    if (n >= sizeof buf) n = sizeof buf - 1;
+    memcpy(buf, p, n); buf[n] = 0;
+    return buf;
+}
+
+static void hdr_copy(char *dst, size_t cap, const char *line,
+                     const char *key) {
+    strncpy(dst, hdr_val(line, key), cap - 1);
+    dst[cap - 1] = 0;
+}
+
+static int run_replay(const char *path, int pace_ms) {
+    FILE *f = fopen(path, "r");
+    if (!f) {
+        fprintf(stderr, "bms_gen: cannot open replay file %s\n", path);
+        return 1;
+    }
+    int coid = open_sup();
+    if (coid < 0) {
+        fprintf(stderr, "bms_gen: supervisor not found\n");
+        fclose(f);
+        return 1;
+    }
+    char line[1024];
+    while (fgets(line, sizeof line, f)) {
+        if (strncmp(line, "TRIALHDR ", 9) != 0) continue;
+        char fault[16], style[16], params[96], src[160], scope[8];
+        hdr_copy(fault, sizeof fault, line, "fault");
+        hdr_copy(style, sizeof style, line, "style");
+        hdr_copy(params, sizeof params, line, "params");
+        hdr_copy(src, sizeof src, line, "src");
+        hdr_copy(scope, sizeof scope, line, "scope");
+        int idx = atoi(hdr_val(line, "idx"));
+        int code = atoi(hdr_val(line, "code"));
+        int cell = atoi(hdr_val(line, "cell"));
+        int inj_at = atoi(hdr_val(line, "inj_at"));
+        int freeze_ms = atoi(hdr_val(line, "freeze_ms"));
+        int nsamples = atoi(hdr_val(line, "nsamples"));
+        double max_dev = atof(hdr_val(line, "max_dev"));
+        printf("TRUTH seed=%d cells=4 fault=%s cell=%d inj_at=%d "
+               "style=%s nsamples=%d src=%s params=%s scope=%s\n",
+               idx, fault, cell, inj_at, style, nsamples, src,
+               params, scope);
+        fflush(stdout);
+        int n = 0, ended = 0;
+        while (n < nsamples && fgets(line, sizeof line, f)) {
+            if (!strncmp(line, "ENDTRIAL", 8)) { ended = 1; break; }
+            float v[4], t0, t1, pack;
+            if (sscanf(line, "%f %f %f %f %f %f %f", &v[0], &v[1],
+                       &v[2], &v[3], &t0, &t1, &pack) != 7)
+                continue;
+            if (code == INJ_FREEZE && n == inj_at)
+                sleep_ms(freeze_ms);
+            bms_sample_t s; memset(&s, 0, sizeof s);
+            s.type = BMS_MSG_TYPE; s.seq = n; s.ncells = 4;
+            for (int c = 0; c < 4; c++) s.cell[c] = v[c];
+            s.temp[0] = t0; s.temp[1] = t1; s.pack_v = pack;
+            s.inj = (code != INJ_NONE && n == inj_at) ? code
+                                                      : INJ_NONE;
+            if (MsgSend(coid, &s, sizeof s, NULL, 0) < 0) break;
+            if (pace_ms > 0) sleep_ms(pace_ms);
+            n++;
+        }
+        while (!ended && fgets(line, sizeof line, f)) {
+            if (!strncmp(line, "ENDTRIAL", 8)) break;
+        }
+        if (code == INJ_DRIFT || code == INJ_STUCK)
+            printf("LIARDEV seed=%d max_dev=%.3f\n", idx, max_dev);
+        fflush(stdout);
+        send_end(coid);
+    }
+    fclose(f);
+    return 0;
+}
+
 int main(int argc, char **argv) {
     const char *sc = argc > 1 ? argv[1] : "normal";
     if (!strcmp(sc, "trial") || !strcmp(sc, "trial2")) {
@@ -377,6 +479,11 @@ int main(int argc, char **argv) {
         int ncells = argc > 4 ? atoi(argv[4]) : 4;
         int pace = argc > 5 ? atoi(argv[5]) : 20;
         return run_liars(seed0, count, ncells, pace);
+    }
+    if (!strcmp(sc, "replay")) {
+        const char *path = argc > 2 ? argv[2] : "";
+        int pace = argc > 3 ? atoi(argv[3]) : 2;
+        return run_replay(path, pace);
     }
     if (!strcmp(sc, "quit")) {
         int coid = open_sup();

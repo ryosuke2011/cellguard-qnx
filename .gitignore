@@ -3,3 +3,6 @@
 
 __pycache__/
 *.pyc
+
+# Raw NASA .mat files (see verification/realdata/PROVENANCE.md)
+/verification/realdata/raw/
