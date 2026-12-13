@@ -1,0 +1,82 @@
+
+TRUTH seed=0 cells=4 fault=NONE cell=-1 inj_at=0 style=none nsamples=178 src=B0005#0,B0006#0,B0007#0,B0018#0 params=- scope=env
+TRUTH seed=1 cells=4 fault=NONE cell=-1 inj_at=0 style=none nsamples=183 src=B0005#9,B0006#9,B0007#9,B0018#9 params=- scope=env
+TRUTH seed=2 cells=4 fault=NONE cell=-1 inj_at=0 style=none nsamples=187 src=B0005#17,B0006#17,B0007#17,B0018#17 params=- scope=env
+TRUTH seed=3 cells=4 fault=NONE cell=-1 inj_at=0 style=none nsamples=185 src=B0005#26,B0006#26,B0007#26,B0018#26 params=- scope=env
+TRUTH seed=4 cells=4 fault=NONE cell=-1 inj_at=0 style=none nsamples=180 src=B0005#35,B0006#35,B0007#35,B0018#35 params=- scope=env
+TRUTH seed=5 cells=4 fault=NONE cell=-1 inj_at=0 style=none nsamples=178 src=B0005#44,B0006#44,B0007#44,B0018#44 params=- scope=env
+TRUTH seed=6 cells=4 fault=NONE cell=-1 inj_at=0 style=none nsamples=181 src=B0005#52,B0006#52,B0007#52,B0018#52 params=- scope=env
+TRUTH seed=7 cells=4 fault=NONE cell=-1 inj_at=0 style=none nsamples=176 src=B0005#61,B0006#61,B0007#61,B0018#61 params=- scope=env
+TRUTH seed=8 cells=4 fault=OV cell=3 inj_at=28 style=ramp nsamples=187 src=B0005#17,B0006#17,B0007#17,B0018#17 params=step:0.020 scope=env
+TRUTH seed=9 cells=4 fault=OV cell=1 inj_at=41 style=ramp nsamples=185 src=B0005#26,B0006#26,B0007#26,B0018#26 params=step:0.050 scope=env
+TRUTH seed=10 cells=4 fault=OV cell=2 inj_at=22 style=ramp nsamples=180 src=B0005#35,B0006#35,B0007#35,B0018#35 params=step:0.050 scope=env
+TRUTH seed=11 cells=4 fault=OV cell=3 inj_at=43 style=ramp nsamples=178 src=B0005#44,B0006#44,B0007#44,B0018#44 params=step:0.030 scope=env
+TRUTH seed=12 cells=4 fault=OV cell=1 inj_at=31 style=ramp nsamples=181 src=B0005#52,B0006#52,B0007#52,B0018#52 params=step:0.030 scope=env
+TRUTH seed=13 cells=4 fault=OV cell=0 inj_at=23 style=step nsamples=176 src=B0005#61,B0006#61,B0007#61,B0018#61 params=mag:4.540 scope=env
+TRUTH seed=14 cells=4 fault=OV cell=2 inj_at=25 style=step nsamples=171 src=B0005#70,B0006#70,B0007#70,B0018#70 params=mag:4.600 scope=env
+TRUTH seed=15 cells=4 fault=OV cell=0 inj_at=22 style=ramp nsamples=170 src=B0005#79,B0006#79,B0007#79,B0018#79 params=step:0.030 scope=env
+TRUTH seed=16 cells=4 fault=UV cell=3 inj_at=40 style=ramp nsamples=180 src=B0005#35,B0006#35,B0007#35,B0018#35 params=step:0.040 scope=env
+TRUTH seed=17 cells=4 fault=UV cell=2 inj_at=28 style=ramp nsamples=178 src=B0005#44,B0006#44,B0007#44,B0018#44 params=step:0.030 scope=env
+TRUTH seed=18 cells=4 fault=UV cell=3 inj_at=37 style=ramp nsamples=181 src=B0005#52,B0006#52,B0007#52,B0018#52 params=step:0.030 scope=env
+TRUTH seed=19 cells=4 fault=UV cell=2 inj_at=24 style=step nsamples=176 src=B0005#61,B0006#61,B0007#61,B0018#61 params=mag:2.480 scope=env
+TRUTH seed=20 cells=4 fault=UV cell=2 inj_at=45 style=step nsamples=171 src=B0005#70,B0006#70,B0007#70,B0018#70 params=mag:2.440 scope=env
+TRUTH seed=21 cells=4 fault=UV cell=3 inj_at=37 style=step nsamples=170 src=B0005#79,B0006#79,B0007#79,B0018#79 params=mag:2.440 scope=env
+TRUTH seed=22 cells=4 fault=UV cell=1 inj_at=31 style=step nsamples=167 src=B0005#87,B0006#87,B0007#87,B0018#87 params=mag:2.590 scope=env
+TRUTH seed=23 cells=4 fault=UV cell=3 inj_at=42 style=step nsamples=169 src=B0005#96,B0006#96,B0007#96,B0018#96 params=mag:2.480 scope=env
+TRUTH seed=24 cells=4 fault=OT cell=2 inj_at=32 style=step nsamples=181 src=B0005#52,B0006#52,B0007#52,B0018#52 params=mag:87.000 scope=env
+TRUTH seed=25 cells=4 fault=OT cell=3 inj_at=25 style=ramp nsamples=176 src=B0005#61,B0006#61,B0007#61,B0018#61 params=step:2.000 scope=env
+TRUTH seed=26 cells=4 fault=OT cell=3 inj_at=27 style=step nsamples=171 src=B0005#70,B0006#70,B0007#70,B0018#70 params=mag:90.000 scope=env
+TRUTH seed=27 cells=4 fault=OT cell=2 inj_at=43 style=step nsamples=170 src=B0005#79,B0006#79,B0007#79,B0018#79 params=mag:84.000 scope=env
+TRUTH seed=28 cells=4 fault=OT cell=2 inj_at=25 style=ramp nsamples=167 src=B0005#87,B0006#87,B0007#87,B0018#87 params=step:3.000 scope=env
+TRUTH seed=29 cells=4 fault=OT cell=2 inj_at=32 style=ramp nsamples=169 src=B0005#96,B0006#96,B0007#96,B0018#96 params=step:5.000 scope=env
+TRUTH seed=30 cells=4 fault=OT cell=3 inj_at=24 style=step nsamples=167 src=B0005#105,B0006#105,B0007#105,B0018#105 params=mag:83.000 scope=env
+TRUTH seed=31 cells=4 fault=OT cell=2 inj_at=38 style=step nsamples=164 src=B0005#114,B0006#114,B0007#114,B0018#114 params=mag:78.000 scope=env
+TRUTH seed=32 cells=4 fault=MM cell=1 inj_at=27 style=step nsamples=171 src=B0005#70,B0006#70,B0007#70,B0018#70 params=mag:0.770 scope=env
+TRUTH seed=33 cells=4 fault=MM cell=2 inj_at=22 style=ramp nsamples=170 src=B0005#79,B0006#79,B0007#79,B0018#79 params=step:0.050 scope=env
+TRUTH seed=34 cells=4 fault=MM cell=2 inj_at=40 style=step nsamples=167 src=B0005#87,B0006#87,B0007#87,B0018#87 params=mag:1.040 scope=env
+TRUTH seed=35 cells=4 fault=MM cell=2 inj_at=26 style=ramp nsamples=169 src=B0005#96,B0006#96,B0007#96,B0018#96 params=step:0.090 scope=env
+TRUTH seed=36 cells=4 fault=MM cell=1 inj_at=26 style=ramp nsamples=167 src=B0005#105,B0006#105,B0007#105,B0018#105 params=step:0.090 scope=env
+TRUTH seed=37 cells=4 fault=MM cell=2 inj_at=22 style=step nsamples=164 src=B0005#114,B0006#114,B0007#114,B0018#114 params=mag:1.480 scope=env
+TRUTH seed=38 cells=4 fault=MM cell=3 inj_at=44 style=ramp nsamples=164 src=B0005#122,B0006#122,B0007#122,B0018#122 params=step:0.120 scope=env
+TRUTH seed=39 cells=4 fault=MM cell=2 inj_at=31 style=step nsamples=160 src=B0005#131,B0006#131,B0007#131,B0018#131 params=mag:0.560 scope=env
+TRUTH seed=40 cells=4 fault=FREEZE cell=1 inj_at=36 style=hold nsamples=167 src=B0005#87,B0006#87,B0007#87,B0018#87 params=freeze_ms:563 scope=env
+TRUTH seed=41 cells=4 fault=FREEZE cell=3 inj_at=36 style=hold nsamples=169 src=B0005#96,B0006#96,B0007#96,B0018#96 params=freeze_ms:450 scope=env
+TRUTH seed=42 cells=4 fault=FREEZE cell=1 inj_at=33 style=hold nsamples=167 src=B0005#105,B0006#105,B0007#105,B0018#105 params=freeze_ms:609 scope=env
+TRUTH seed=43 cells=4 fault=FREEZE cell=2 inj_at=28 style=hold nsamples=164 src=B0005#114,B0006#114,B0007#114,B0018#114 params=freeze_ms:314 scope=env
+TRUTH seed=44 cells=4 fault=FREEZE cell=3 inj_at=40 style=hold nsamples=164 src=B0005#122,B0006#122,B0007#122,B0018#122 params=freeze_ms:624 scope=env
+TRUTH seed=45 cells=4 fault=FREEZE cell=3 inj_at=34 style=hold nsamples=160 src=B0005#131,B0006#131,B0007#131,B0018#131 params=freeze_ms:442 scope=env
+TRUTH seed=46 cells=4 fault=FREEZE cell=2 inj_at=44 style=hold nsamples=178 src=B0005#0,B0006#0,B0007#0,B0018#0 params=freeze_ms:426 scope=env
+TRUTH seed=47 cells=4 fault=FREEZE cell=2 inj_at=32 style=hold nsamples=183 src=B0005#9,B0006#9,B0007#9,B0018#9 params=freeze_ms:618 scope=env
+TRUTH seed=48 cells=4 fault=DRIFT cell=2 inj_at=42 style=drift nsamples=167 src=B0005#105,B0006#105,B0007#105,B0018#105 params=rate:0.0020,cap:0.20,dir:+1 scope=env
+LIARDEV seed=48 max_dev=0.200
+TRUTH seed=49 cells=4 fault=DRIFT cell=1 inj_at=24 style=drift nsamples=164 src=B0005#114,B0006#114,B0007#114,B0018#114 params=rate:0.0080,cap:0.35,dir:-1 scope=env
+LIARDEV seed=49 max_dev=0.350
+TRUTH seed=50 cells=4 fault=DRIFT cell=0 inj_at=42 style=drift nsamples=164 src=B0005#122,B0006#122,B0007#122,B0018#122 params=rate:0.0080,cap:0.50,dir:+1 scope=env
+LIARDEV seed=50 max_dev=0.500
+TRUTH seed=51 cells=4 fault=DRIFT cell=3 inj_at=27 style=drift nsamples=160 src=B0005#131,B0006#131,B0007#131,B0018#131 params=rate:0.0020,cap:0.35,dir:+1 scope=env
+LIARDEV seed=51 max_dev=0.266
+TRUTH seed=52 cells=4 fault=DRIFT cell=2 inj_at=43 style=drift nsamples=178 src=B0005#0,B0006#0,B0007#0,B0018#0 params=rate:0.0160,cap:0.20,dir:-1 scope=env
+LIARDEV seed=52 max_dev=0.200
+TRUTH seed=53 cells=4 fault=DRIFT cell=1 inj_at=33 style=drift nsamples=183 src=B0005#9,B0006#9,B0007#9,B0018#9 params=rate:0.0160,cap:0.50,dir:+1 scope=env
+LIARDEV seed=53 max_dev=0.500
+TRUTH seed=54 cells=4 fault=DRIFT cell=3 inj_at=39 style=drift nsamples=187 src=B0005#17,B0006#17,B0007#17,B0018#17 params=rate:0.0160,cap:0.20,dir:-1 scope=env
+LIARDEV seed=54 max_dev=0.200
+TRUTH seed=55 cells=4 fault=DRIFT cell=1 inj_at=32 style=drift nsamples=185 src=B0005#26,B0006#26,B0007#26,B0018#26 params=rate:0.0040,cap:0.35,dir:-1 scope=env
+LIARDEV seed=55 max_dev=0.350
+TRUTH seed=56 cells=4 fault=STUCK cell=2 inj_at=30 style=stuck nsamples=164 src=B0005#122,B0006#122,B0007#122,B0018#122 params=- scope=env
+LIARDEV seed=56 max_dev=0.449
+TRUTH seed=57 cells=4 fault=STUCK cell=0 inj_at=23 style=stuck nsamples=160 src=B0005#131,B0006#131,B0007#131,B0018#131 params=- scope=env
+LIARDEV seed=57 max_dev=0.680
+TRUTH seed=58 cells=4 fault=STUCK cell=0 inj_at=42 style=stuck nsamples=178 src=B0005#0,B0006#0,B0007#0,B0018#0 params=- scope=env
+LIARDEV seed=58 max_dev=0.741
+TRUTH seed=59 cells=4 fault=STUCK cell=2 inj_at=45 style=stuck nsamples=183 src=B0005#9,B0006#9,B0007#9,B0018#9 params=- scope=env
+LIARDEV seed=59 max_dev=0.497
+TRUTH seed=60 cells=4 fault=STUCK cell=2 inj_at=38 style=stuck nsamples=187 src=B0005#17,B0006#17,B0007#17,B0018#17 params=- scope=env
+LIARDEV seed=60 max_dev=0.484
+TRUTH seed=61 cells=4 fault=STUCK cell=3 inj_at=36 style=stuck nsamples=185 src=B0005#26,B0006#26,B0007#26,B0018#26 params=- scope=env
+LIARDEV seed=61 max_dev=0.812
+TRUTH seed=62 cells=4 fault=STUCK cell=2 inj_at=29 style=stuck nsamples=180 src=B0005#35,B0006#35,B0007#35,B0018#35 params=- scope=env
+LIARDEV seed=62 max_dev=0.446
+TRUTH seed=63 cells=4 fault=STUCK cell=0 inj_at=28 style=stuck nsamples=178 src=B0005#44,B0006#44,B0007#44,B0018#44 params=- scope=env
+LIARDEV seed=63 max_dev=0.512
+TRUTH seed=64 cells=4 fault=NONE cell=-1 inj_at=0 style=none nsamples=200 src=B0005#0,B0006#0,B0007#0,B0018#0 params=- scope=full

@@ -5,7 +5,9 @@
 #  threshold-only baseline - see the last three sections;
 #  2026-12-13: blind-spot (plausible-liar) campaign - see the
 #  Blind-spot measurement section; forge-report/ regenerated
-#  against the post-blind-spot binaries, 14/14 PASS)
+#  against the post-blind-spot binaries, 14/14 PASS;
+#  2026-12-13: real-data validation on NASA PCoE measured
+#  battery traces - see the last section)
 
 ## Scripted scenarios
 
@@ -437,3 +439,99 @@ rule is the difference between 33 detections and none.
    The driver was amended to retry the deploy until the
    fetch path answers. Zero trials produced. The campaign
    then ran exactly once, as registered.
+
+## Real-data validation (2026-12-13, pre-registered)
+
+Every campaign above runs on generator-invented traces. This
+one replays **measured** data through the unmodified
+supervisor. Protocol: `verification/realdata-protocol.md`,
+committed before the run (6d06c01); predictions P1-P4 were
+registered in advance.
+
+**Data.** NASA Ames PCoE "Battery Data Set" (Saha & Goebel,
+2007): four Li-ion 18650 cells (B0005, B0006, B0007, B0018)
+discharged at 2 A at room temperature, measured terminal
+voltage / current / temperature time series, 168 / 168 / 168 /
+132 discharge cycles (provenance, retrieval and SHA-256:
+`verification/realdata/PROVENANCE.md`). The data set holds
+single cells, not packs, so the pack under test is an
+**assembly of four real cell traces**: the j-th discharge
+cycle of each battery, each resampled by linear interpolation
+to 200 points over its own measured duration and aligned by
+sample index (16 quartets spread over the cells' common
+life). temp[0]/temp[1] are B0005's and B0006's measured
+temperature traces. `pack_v` is the sum of the true cell
+voltages (the independent pack path), exactly as in the
+liar design. The adapter is `tools/prepare_realdata.py`;
+its output, `verification/realdata/pack-replay.txt`, is
+committed and reproduces the campaign byte for byte.
+
+**Method.** 64 envelope trials (8 fault classes x 8, on the
+prefix of each quartet inside the supervisor's envelope -
+first sample where any cell falls below 2.90 V ends the
+prefix; realised lengths 160-187 samples) plus one
+full-range scope probe, streamed by the new `bms_gen replay`
+mode at 2 ms pace into one stats-mode supervisor session.
+The supervisor is byte-identical to the blind-spot build;
+the regression gate (canonical guest-test.sh) was re-run
+first: **14/14 PASS** (`verification/realdata-gate.log`).
+Raw logs: `verification/realdata-gen.log` (TRUTH + LIARDEV),
+`verification/realdata-sup.log` (TRIAL); aggregation by
+`tools/analyze_realdata.py` into
+`verification/realdata-results.json`. Run exactly once;
+TRUTH and TRIAL counts asserted (65 = 65).
+
+| Class | Trials | Detected | False-positive trials |
+|-------|--------|----------|-----------------------|
+| OV    | 8 | **8** | 0 |
+| UV    | 8 | **8** | 0 |
+| OT    | 8 | **8** | 0 |
+| MM    | 8 | **8** | 0 |
+| FREEZE| 8 | **8** | 0 |
+| DRIFT | 8 | 4 | 0 |
+| STUCK | 8 | **8** | 0 |
+| NONE  | 8 | 0 firings of any rule, in any trial | - |
+
+- **P1 holds.** The five announced faults behave on real
+  traces exactly as on synthetic ones: 40/40 detected,
+  detection latency 0-4 samples (means 0.6-1.4 by class),
+  FREEZE caught by the silence rule at gap 302-303 ms.
+  The real baseline underneath the faults - four aged cells
+  with different capacities, real measurement noise, the
+  load-step transient at discharge start - changed nothing.
+- **P2 holds.** The 8 fault-free real traces produced **zero
+  firings of any rule**: no false OV/UV from measurement
+  noise, no false MM from float summation over real values,
+  no false OT (measured cell temperatures peak at ~41 C,
+  far under the 60 C threshold).
+- **P3 holds.** DRIFT detection is again the exact 0.30 V
+  step function of the realised deviation, no exceptions:
+  detected at max_dev 0.350 / 0.500 / 0.500 / 0.350 V,
+  undetected at 0.200 / 0.266 / 0.200 / 0.200 V - the same
+  blind spot, at the same place, on real data.
+- **P4 fails - and the reason is measured, not spun.** The
+  prediction was that a frozen channel would drift too
+  slowly against a real curve to reach 0.30 V inside the
+  window. In fact the frozen channel is compared against
+  the **whole remaining fall** of its real trace inside the
+  envelope segment (freezes at samples 23-45 of 160-187):
+  realised deviations were 0.446-0.812 V, all past the
+  tolerance, so STUCK was caught 8/8, every time by
+  FAULT_MM. The synthetic campaign's 0.15 V excursion group
+  (0/4 detected) has no analogue here because a real
+  discharge does not stop falling after 0.15 V.
+- **Scope probe (not in the rates above).** Quartet 0 at
+  full range, no envelope clip, no injection: FAULT_UV
+  fired 4 times, once as each cell crossed 2.80 V on its
+  way to its real cut-off (2.7 / 2.5 / 2.2 / 2.5 V). That
+  is the rule working as specified outside the stated
+  envelope, measured and published rather than clipped
+  away in silence - the envelope trials above end at
+  2.90 V precisely so that "no false positives" is a claim
+  about in-envelope operation only.
+
+Net: on measured battery data the supervisor detects every
+announced fault and every fast liar it detected on synthetic
+data, stays silent on fault-free real traces, and keeps
+exactly the one blind spot the synthetic campaign mapped -
+a lie that never grows past 0.30 V of pack discrepancy.

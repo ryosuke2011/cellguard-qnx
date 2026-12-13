@@ -1,0 +1,1768 @@
+{
+ "campaign": "real-data validation (NASA PCoE Battery Data Set, protocol realdata-protocol.md)",
+ "trials_env": 64,
+ "summary": {
+  "NONE": {
+   "trials": 8,
+   "detected": 0,
+   "falsepos_trials": 0
+  },
+  "OV": {
+   "trials": 8,
+   "detected": 8,
+   "falsepos_trials": 0
+  },
+  "UV": {
+   "trials": 8,
+   "detected": 8,
+   "falsepos_trials": 0
+  },
+  "OT": {
+   "trials": 8,
+   "detected": 8,
+   "falsepos_trials": 0
+  },
+  "MM": {
+   "trials": 8,
+   "detected": 8,
+   "falsepos_trials": 0
+  },
+  "FREEZE": {
+   "trials": 8,
+   "detected": 8,
+   "falsepos_trials": 0
+  },
+  "DRIFT": {
+   "trials": 8,
+   "detected": 4,
+   "falsepos_trials": 0
+  },
+  "STUCK": {
+   "trials": 8,
+   "detected": 8,
+   "falsepos_trials": 0
+  }
+ },
+ "none_trials_with_firings": [],
+ "drift_trials": [
+  {
+   "idx": 48,
+   "max_dev": 0.2,
+   "detected": 0
+  },
+  {
+   "idx": 49,
+   "max_dev": 0.35,
+   "detected": 1
+  },
+  {
+   "idx": 50,
+   "max_dev": 0.5,
+   "detected": 1
+  },
+  {
+   "idx": 51,
+   "max_dev": 0.266,
+   "detected": 0
+  },
+  {
+   "idx": 52,
+   "max_dev": 0.2,
+   "detected": 0
+  },
+  {
+   "idx": 53,
+   "max_dev": 0.5,
+   "detected": 1
+  },
+  {
+   "idx": 54,
+   "max_dev": 0.2,
+   "detected": 0
+  },
+  {
+   "idx": 55,
+   "max_dev": 0.35,
+   "detected": 1
+  }
+ ],
+ "p3_boundary_holds": true,
+ "stuck_trials": [
+  {
+   "idx": 56,
+   "max_dev": 0.449,
+   "detected": 1
+  },
+  {
+   "idx": 57,
+   "max_dev": 0.68,
+   "detected": 1
+  },
+  {
+   "idx": 58,
+   "max_dev": 0.741,
+   "detected": 1
+  },
+  {
+   "idx": 59,
+   "max_dev": 0.497,
+   "detected": 1
+  },
+  {
+   "idx": 60,
+   "max_dev": 0.484,
+   "detected": 1
+  },
+  {
+   "idx": 61,
+   "max_dev": 0.812,
+   "detected": 1
+  },
+  {
+   "idx": 62,
+   "max_dev": 0.446,
+   "detected": 1
+  },
+  {
+   "idx": 63,
+   "max_dev": 0.512,
+   "detected": 1
+  }
+ ],
+ "scope_probe": [
+  {
+   "idx": 64,
+   "fault": "NONE",
+   "scope": "full",
+   "src": "B0005#0,B0006#0,B0007#0,B0018#0",
+   "cell": -1,
+   "inj_at": 0,
+   "style": "none",
+   "params": "-",
+   "nsamples": 200,
+   "max_dev": null,
+   "detected": 0,
+   "falsepos": 1,
+   "det_lat_samples": -1,
+   "faults": {
+    "ov": 0,
+    "uv": 4,
+    "ot": 0,
+    "mm": 0,
+    "sens": 0
+   },
+   "events": [
+    "bms-sup: FAULT_UV at sample 181 -> contactor OPEN",
+    "bms-sup: FAULT_UV at sample 186 -> contactor OPEN",
+    "bms-sup: FAULT_UV at sample 194 -> contactor OPEN",
+    "bms-sup: FAULT_UV at sample 198 -> contactor OPEN"
+   ]
+  }
+ ],
+ "records": [
+  {
+   "idx": 0,
+   "fault": "NONE",
+   "scope": "env",
+   "src": "B0005#0,B0006#0,B0007#0,B0018#0",
+   "cell": -1,
+   "inj_at": 0,
+   "style": "none",
+   "params": "-",
+   "nsamples": 178,
+   "max_dev": null,
+   "detected": 0,
+   "falsepos": 0,
+   "det_lat_samples": -1,
+   "faults": {
+    "ov": 0,
+    "uv": 0,
+    "ot": 0,
+    "mm": 0,
+    "sens": 0
+   },
+   "events": []
+  },
+  {
+   "idx": 1,
+   "fault": "NONE",
+   "scope": "env",
+   "src": "B0005#9,B0006#9,B0007#9,B0018#9",
+   "cell": -1,
+   "inj_at": 0,
+   "style": "none",
+   "params": "-",
+   "nsamples": 183,
+   "max_dev": null,
+   "detected": 0,
+   "falsepos": 0,
+   "det_lat_samples": -1,
+   "faults": {
+    "ov": 0,
+    "uv": 0,
+    "ot": 0,
+    "mm": 0,
+    "sens": 0
+   },
+   "events": []
+  },
+  {
+   "idx": 2,
+   "fault": "NONE",
+   "scope": "env",
+   "src": "B0005#17,B0006#17,B0007#17,B0018#17",
+   "cell": -1,
+   "inj_at": 0,
+   "style": "none",
+   "params": "-",
+   "nsamples": 187,
+   "max_dev": null,
+   "detected": 0,
+   "falsepos": 0,
+   "det_lat_samples": -1,
+   "faults": {
+    "ov": 0,
+    "uv": 0,
+    "ot": 0,
+    "mm": 0,
+    "sens": 0
+   },
+   "events": []
+  },
+  {
+   "idx": 3,
+   "fault": "NONE",
+   "scope": "env",
+   "src": "B0005#26,B0006#26,B0007#26,B0018#26",
+   "cell": -1,
+   "inj_at": 0,
+   "style": "none",
+   "params": "-",
+   "nsamples": 185,
+   "max_dev": null,
+   "detected": 0,
+   "falsepos": 0,
+   "det_lat_samples": -1,
+   "faults": {
+    "ov": 0,
+    "uv": 0,
+    "ot": 0,
+    "mm": 0,
+    "sens": 0
+   },
+   "events": []
+  },
+  {
+   "idx": 4,
+   "fault": "NONE",
+   "scope": "env",
+   "src": "B0005#35,B0006#35,B0007#35,B0018#35",
+   "cell": -1,
+   "inj_at": 0,
+   "style": "none",
+   "params": "-",
+   "nsamples": 180,
+   "max_dev": null,
+   "detected": 0,
+   "falsepos": 0,
+   "det_lat_samples": -1,
+   "faults": {
+    "ov": 0,
+    "uv": 0,
+    "ot": 0,
+    "mm": 0,
+    "sens": 0
+   },
+   "events": []
+  },
+  {
+   "idx": 5,
+   "fault": "NONE",
+   "scope": "env",
+   "src": "B0005#44,B0006#44,B0007#44,B0018#44",
+   "cell": -1,
+   "inj_at": 0,
+   "style": "none",
+   "params": "-",
+   "nsamples": 178,
+   "max_dev": null,
+   "detected": 0,
+   "falsepos": 0,
+   "det_lat_samples": -1,
+   "faults": {
+    "ov": 0,
+    "uv": 0,
+    "ot": 0,
+    "mm": 0,
+    "sens": 0
+   },
+   "events": []
+  },
+  {
+   "idx": 6,
+   "fault": "NONE",
+   "scope": "env",
+   "src": "B0005#52,B0006#52,B0007#52,B0018#52",
+   "cell": -1,
+   "inj_at": 0,
+   "style": "none",
+   "params": "-",
+   "nsamples": 181,
+   "max_dev": null,
+   "detected": 0,
+   "falsepos": 0,
+   "det_lat_samples": -1,
+   "faults": {
+    "ov": 0,
+    "uv": 0,
+    "ot": 0,
+    "mm": 0,
+    "sens": 0
+   },
+   "events": []
+  },
+  {
+   "idx": 7,
+   "fault": "NONE",
+   "scope": "env",
+   "src": "B0005#61,B0006#61,B0007#61,B0018#61",
+   "cell": -1,
+   "inj_at": 0,
+   "style": "none",
+   "params": "-",
+   "nsamples": 176,
+   "max_dev": null,
+   "detected": 0,
+   "falsepos": 0,
+   "det_lat_samples": -1,
+   "faults": {
+    "ov": 0,
+    "uv": 0,
+    "ot": 0,
+    "mm": 0,
+    "sens": 0
+   },
+   "events": []
+  },
+  {
+   "idx": 8,
+   "fault": "OV",
+   "scope": "env",
+   "src": "B0005#17,B0006#17,B0007#17,B0018#17",
+   "cell": 3,
+   "inj_at": 28,
+   "style": "ramp",
+   "params": "step:0.020",
+   "nsamples": 187,
+   "max_dev": null,
+   "detected": 1,
+   "falsepos": 0,
+   "det_lat_samples": 3,
+   "faults": {
+    "ov": 1,
+    "uv": 0,
+    "ot": 0,
+    "mm": 0,
+    "sens": 0
+   },
+   "events": [
+    "bms-sup: FAULT_OV at sample 32 -> contactor OPEN"
+   ]
+  },
+  {
+   "idx": 9,
+   "fault": "OV",
+   "scope": "env",
+   "src": "B0005#26,B0006#26,B0007#26,B0018#26",
+   "cell": 1,
+   "inj_at": 41,
+   "style": "ramp",
+   "params": "step:0.050",
+   "nsamples": 185,
+   "max_dev": null,
+   "detected": 1,
+   "falsepos": 0,
+   "det_lat_samples": 1,
+   "faults": {
+    "ov": 1,
+    "uv": 0,
+    "ot": 0,
+    "mm": 0,
+    "sens": 0
+   },
+   "events": [
+    "bms-sup: FAULT_OV at sample 43 -> contactor OPEN"
+   ]
+  },
+  {
+   "idx": 10,
+   "fault": "OV",
+   "scope": "env",
+   "src": "B0005#35,B0006#35,B0007#35,B0018#35",
+   "cell": 2,
+   "inj_at": 22,
+   "style": "ramp",
+   "params": "step:0.050",
+   "nsamples": 180,
+   "max_dev": null,
+   "detected": 1,
+   "falsepos": 0,
+   "det_lat_samples": 1,
+   "faults": {
+    "ov": 1,
+    "uv": 0,
+    "ot": 0,
+    "mm": 0,
+    "sens": 0
+   },
+   "events": [
+    "bms-sup: FAULT_OV at sample 24 -> contactor OPEN"
+   ]
+  },
+  {
+   "idx": 11,
+   "fault": "OV",
+   "scope": "env",
+   "src": "B0005#44,B0006#44,B0007#44,B0018#44",
+   "cell": 3,
+   "inj_at": 43,
+   "style": "ramp",
+   "params": "step:0.030",
+   "nsamples": 178,
+   "max_dev": null,
+   "detected": 1,
+   "falsepos": 0,
+   "det_lat_samples": 2,
+   "faults": {
+    "ov": 1,
+    "uv": 0,
+    "ot": 0,
+    "mm": 0,
+    "sens": 0
+   },
+   "events": [
+    "bms-sup: FAULT_OV at sample 46 -> contactor OPEN"
+   ]
+  },
+  {
+   "idx": 12,
+   "fault": "OV",
+   "scope": "env",
+   "src": "B0005#52,B0006#52,B0007#52,B0018#52",
+   "cell": 1,
+   "inj_at": 31,
+   "style": "ramp",
+   "params": "step:0.030",
+   "nsamples": 181,
+   "max_dev": null,
+   "detected": 1,
+   "falsepos": 0,
+   "det_lat_samples": 2,
+   "faults": {
+    "ov": 1,
+    "uv": 0,
+    "ot": 0,
+    "mm": 0,
+    "sens": 0
+   },
+   "events": [
+    "bms-sup: FAULT_OV at sample 34 -> contactor OPEN"
+   ]
+  },
+  {
+   "idx": 13,
+   "fault": "OV",
+   "scope": "env",
+   "src": "B0005#61,B0006#61,B0007#61,B0018#61",
+   "cell": 0,
+   "inj_at": 23,
+   "style": "step",
+   "params": "mag:4.540",
+   "nsamples": 176,
+   "max_dev": null,
+   "detected": 1,
+   "falsepos": 0,
+   "det_lat_samples": 0,
+   "faults": {
+    "ov": 1,
+    "uv": 0,
+    "ot": 0,
+    "mm": 0,
+    "sens": 0
+   },
+   "events": [
+    "bms-sup: FAULT_OV at sample 24 -> contactor OPEN"
+   ]
+  },
+  {
+   "idx": 14,
+   "fault": "OV",
+   "scope": "env",
+   "src": "B0005#70,B0006#70,B0007#70,B0018#70",
+   "cell": 2,
+   "inj_at": 25,
+   "style": "step",
+   "params": "mag:4.600",
+   "nsamples": 171,
+   "max_dev": null,
+   "detected": 1,
+   "falsepos": 0,
+   "det_lat_samples": 0,
+   "faults": {
+    "ov": 1,
+    "uv": 0,
+    "ot": 0,
+    "mm": 0,
+    "sens": 0
+   },
+   "events": [
+    "bms-sup: FAULT_OV at sample 26 -> contactor OPEN"
+   ]
+  },
+  {
+   "idx": 15,
+   "fault": "OV",
+   "scope": "env",
+   "src": "B0005#79,B0006#79,B0007#79,B0018#79",
+   "cell": 0,
+   "inj_at": 22,
+   "style": "ramp",
+   "params": "step:0.030",
+   "nsamples": 170,
+   "max_dev": null,
+   "detected": 1,
+   "falsepos": 0,
+   "det_lat_samples": 2,
+   "faults": {
+    "ov": 1,
+    "uv": 0,
+    "ot": 0,
+    "mm": 0,
+    "sens": 0
+   },
+   "events": [
+    "bms-sup: FAULT_OV at sample 25 -> contactor OPEN"
+   ]
+  },
+  {
+   "idx": 16,
+   "fault": "UV",
+   "scope": "env",
+   "src": "B0005#35,B0006#35,B0007#35,B0018#35",
+   "cell": 3,
+   "inj_at": 40,
+   "style": "ramp",
+   "params": "step:0.040",
+   "nsamples": 180,
+   "max_dev": null,
+   "detected": 1,
+   "falsepos": 0,
+   "det_lat_samples": 1,
+   "faults": {
+    "ov": 0,
+    "uv": 1,
+    "ot": 0,
+    "mm": 0,
+    "sens": 0
+   },
+   "events": [
+    "bms-sup: FAULT_UV at sample 42 -> contactor OPEN"
+   ]
+  },
+  {
+   "idx": 17,
+   "fault": "UV",
+   "scope": "env",
+   "src": "B0005#44,B0006#44,B0007#44,B0018#44",
+   "cell": 2,
+   "inj_at": 28,
+   "style": "ramp",
+   "params": "step:0.030",
+   "nsamples": 178,
+   "max_dev": null,
+   "detected": 1,
+   "falsepos": 0,
+   "det_lat_samples": 2,
+   "faults": {
+    "ov": 0,
+    "uv": 1,
+    "ot": 0,
+    "mm": 0,
+    "sens": 0
+   },
+   "events": [
+    "bms-sup: FAULT_UV at sample 31 -> contactor OPEN"
+   ]
+  },
+  {
+   "idx": 18,
+   "fault": "UV",
+   "scope": "env",
+   "src": "B0005#52,B0006#52,B0007#52,B0018#52",
+   "cell": 3,
+   "inj_at": 37,
+   "style": "ramp",
+   "params": "step:0.030",
+   "nsamples": 181,
+   "max_dev": null,
+   "detected": 1,
+   "falsepos": 0,
+   "det_lat_samples": 2,
+   "faults": {
+    "ov": 0,
+    "uv": 1,
+    "ot": 0,
+    "mm": 0,
+    "sens": 0
+   },
+   "events": [
+    "bms-sup: FAULT_UV at sample 40 -> contactor OPEN"
+   ]
+  },
+  {
+   "idx": 19,
+   "fault": "UV",
+   "scope": "env",
+   "src": "B0005#61,B0006#61,B0007#61,B0018#61",
+   "cell": 2,
+   "inj_at": 24,
+   "style": "step",
+   "params": "mag:2.480",
+   "nsamples": 176,
+   "max_dev": null,
+   "detected": 1,
+   "falsepos": 0,
+   "det_lat_samples": 0,
+   "faults": {
+    "ov": 0,
+    "uv": 1,
+    "ot": 0,
+    "mm": 0,
+    "sens": 0
+   },
+   "events": [
+    "bms-sup: FAULT_UV at sample 25 -> contactor OPEN"
+   ]
+  },
+  {
+   "idx": 20,
+   "fault": "UV",
+   "scope": "env",
+   "src": "B0005#70,B0006#70,B0007#70,B0018#70",
+   "cell": 2,
+   "inj_at": 45,
+   "style": "step",
+   "params": "mag:2.440",
+   "nsamples": 171,
+   "max_dev": null,
+   "detected": 1,
+   "falsepos": 0,
+   "det_lat_samples": 0,
+   "faults": {
+    "ov": 0,
+    "uv": 1,
+    "ot": 0,
+    "mm": 0,
+    "sens": 0
+   },
+   "events": [
+    "bms-sup: FAULT_UV at sample 46 -> contactor OPEN"
+   ]
+  },
+  {
+   "idx": 21,
+   "fault": "UV",
+   "scope": "env",
+   "src": "B0005#79,B0006#79,B0007#79,B0018#79",
+   "cell": 3,
+   "inj_at": 37,
+   "style": "step",
+   "params": "mag:2.440",
+   "nsamples": 170,
+   "max_dev": null,
+   "detected": 1,
+   "falsepos": 0,
+   "det_lat_samples": 0,
+   "faults": {
+    "ov": 0,
+    "uv": 1,
+    "ot": 0,
+    "mm": 0,
+    "sens": 0
+   },
+   "events": [
+    "bms-sup: FAULT_UV at sample 38 -> contactor OPEN"
+   ]
+  },
+  {
+   "idx": 22,
+   "fault": "UV",
+   "scope": "env",
+   "src": "B0005#87,B0006#87,B0007#87,B0018#87",
+   "cell": 1,
+   "inj_at": 31,
+   "style": "step",
+   "params": "mag:2.590",
+   "nsamples": 167,
+   "max_dev": null,
+   "detected": 1,
+   "falsepos": 0,
+   "det_lat_samples": 0,
+   "faults": {
+    "ov": 0,
+    "uv": 1,
+    "ot": 0,
+    "mm": 0,
+    "sens": 0
+   },
+   "events": [
+    "bms-sup: FAULT_UV at sample 32 -> contactor OPEN"
+   ]
+  },
+  {
+   "idx": 23,
+   "fault": "UV",
+   "scope": "env",
+   "src": "B0005#96,B0006#96,B0007#96,B0018#96",
+   "cell": 3,
+   "inj_at": 42,
+   "style": "step",
+   "params": "mag:2.480",
+   "nsamples": 169,
+   "max_dev": null,
+   "detected": 1,
+   "falsepos": 0,
+   "det_lat_samples": 0,
+   "faults": {
+    "ov": 0,
+    "uv": 1,
+    "ot": 0,
+    "mm": 0,
+    "sens": 0
+   },
+   "events": [
+    "bms-sup: FAULT_UV at sample 43 -> contactor OPEN"
+   ]
+  },
+  {
+   "idx": 24,
+   "fault": "OT",
+   "scope": "env",
+   "src": "B0005#52,B0006#52,B0007#52,B0018#52",
+   "cell": 2,
+   "inj_at": 32,
+   "style": "step",
+   "params": "mag:87.000",
+   "nsamples": 181,
+   "max_dev": null,
+   "detected": 1,
+   "falsepos": 0,
+   "det_lat_samples": 0,
+   "faults": {
+    "ov": 0,
+    "uv": 0,
+    "ot": 1,
+    "mm": 0,
+    "sens": 0
+   },
+   "events": [
+    "bms-sup: FAULT_OT at sample 33 -> contactor OPEN"
+   ]
+  },
+  {
+   "idx": 25,
+   "fault": "OT",
+   "scope": "env",
+   "src": "B0005#61,B0006#61,B0007#61,B0018#61",
+   "cell": 3,
+   "inj_at": 25,
+   "style": "ramp",
+   "params": "step:2.000",
+   "nsamples": 176,
+   "max_dev": null,
+   "detected": 1,
+   "falsepos": 0,
+   "det_lat_samples": 4,
+   "faults": {
+    "ov": 0,
+    "uv": 0,
+    "ot": 1,
+    "mm": 0,
+    "sens": 0
+   },
+   "events": [
+    "bms-sup: FAULT_OT at sample 30 -> contactor OPEN"
+   ]
+  },
+  {
+   "idx": 26,
+   "fault": "OT",
+   "scope": "env",
+   "src": "B0005#70,B0006#70,B0007#70,B0018#70",
+   "cell": 3,
+   "inj_at": 27,
+   "style": "step",
+   "params": "mag:90.000",
+   "nsamples": 171,
+   "max_dev": null,
+   "detected": 1,
+   "falsepos": 0,
+   "det_lat_samples": 0,
+   "faults": {
+    "ov": 0,
+    "uv": 0,
+    "ot": 1,
+    "mm": 0,
+    "sens": 0
+   },
+   "events": [
+    "bms-sup: FAULT_OT at sample 28 -> contactor OPEN"
+   ]
+  },
+  {
+   "idx": 27,
+   "fault": "OT",
+   "scope": "env",
+   "src": "B0005#79,B0006#79,B0007#79,B0018#79",
+   "cell": 2,
+   "inj_at": 43,
+   "style": "step",
+   "params": "mag:84.000",
+   "nsamples": 170,
+   "max_dev": null,
+   "detected": 1,
+   "falsepos": 0,
+   "det_lat_samples": 0,
+   "faults": {
+    "ov": 0,
+    "uv": 0,
+    "ot": 1,
+    "mm": 0,
+    "sens": 0
+   },
+   "events": [
+    "bms-sup: FAULT_OT at sample 44 -> contactor OPEN"
+   ]
+  },
+  {
+   "idx": 28,
+   "fault": "OT",
+   "scope": "env",
+   "src": "B0005#87,B0006#87,B0007#87,B0018#87",
+   "cell": 2,
+   "inj_at": 25,
+   "style": "ramp",
+   "params": "step:3.000",
+   "nsamples": 167,
+   "max_dev": null,
+   "detected": 1,
+   "falsepos": 0,
+   "det_lat_samples": 2,
+   "faults": {
+    "ov": 0,
+    "uv": 0,
+    "ot": 1,
+    "mm": 0,
+    "sens": 0
+   },
+   "events": [
+    "bms-sup: FAULT_OT at sample 28 -> contactor OPEN"
+   ]
+  },
+  {
+   "idx": 29,
+   "fault": "OT",
+   "scope": "env",
+   "src": "B0005#96,B0006#96,B0007#96,B0018#96",
+   "cell": 2,
+   "inj_at": 32,
+   "style": "ramp",
+   "params": "step:5.000",
+   "nsamples": 169,
+   "max_dev": null,
+   "detected": 1,
+   "falsepos": 0,
+   "det_lat_samples": 1,
+   "faults": {
+    "ov": 0,
+    "uv": 0,
+    "ot": 1,
+    "mm": 0,
+    "sens": 0
+   },
+   "events": [
+    "bms-sup: FAULT_OT at sample 34 -> contactor OPEN"
+   ]
+  },
+  {
+   "idx": 30,
+   "fault": "OT",
+   "scope": "env",
+   "src": "B0005#105,B0006#105,B0007#105,B0018#105",
+   "cell": 3,
+   "inj_at": 24,
+   "style": "step",
+   "params": "mag:83.000",
+   "nsamples": 167,
+   "max_dev": null,
+   "detected": 1,
+   "falsepos": 0,
+   "det_lat_samples": 0,
+   "faults": {
+    "ov": 0,
+    "uv": 0,
+    "ot": 1,
+    "mm": 0,
+    "sens": 0
+   },
+   "events": [
+    "bms-sup: FAULT_OT at sample 25 -> contactor OPEN"
+   ]
+  },
+  {
+   "idx": 31,
+   "fault": "OT",
+   "scope": "env",
+   "src": "B0005#114,B0006#114,B0007#114,B0018#114",
+   "cell": 2,
+   "inj_at": 38,
+   "style": "step",
+   "params": "mag:78.000",
+   "nsamples": 164,
+   "max_dev": null,
+   "detected": 1,
+   "falsepos": 0,
+   "det_lat_samples": 0,
+   "faults": {
+    "ov": 0,
+    "uv": 0,
+    "ot": 1,
+    "mm": 0,
+    "sens": 0
+   },
+   "events": [
+    "bms-sup: FAULT_OT at sample 39 -> contactor OPEN"
+   ]
+  },
+  {
+   "idx": 32,
+   "fault": "MM",
+   "scope": "env",
+   "src": "B0005#70,B0006#70,B0007#70,B0018#70",
+   "cell": 1,
+   "inj_at": 27,
+   "style": "step",
+   "params": "mag:0.770",
+   "nsamples": 171,
+   "max_dev": null,
+   "detected": 1,
+   "falsepos": 0,
+   "det_lat_samples": 0,
+   "faults": {
+    "ov": 0,
+    "uv": 0,
+    "ot": 0,
+    "mm": 1,
+    "sens": 0
+   },
+   "events": [
+    "bms-sup: FAULT_MM at sample 28 -> contactor OPEN"
+   ]
+  },
+  {
+   "idx": 33,
+   "fault": "MM",
+   "scope": "env",
+   "src": "B0005#79,B0006#79,B0007#79,B0018#79",
+   "cell": 2,
+   "inj_at": 22,
+   "style": "ramp",
+   "params": "step:0.050",
+   "nsamples": 170,
+   "max_dev": null,
+   "detected": 1,
+   "falsepos": 0,
+   "det_lat_samples": 3,
+   "faults": {
+    "ov": 0,
+    "uv": 0,
+    "ot": 0,
+    "mm": 1,
+    "sens": 0
+   },
+   "events": [
+    "bms-sup: FAULT_MM at sample 26 -> contactor OPEN"
+   ]
+  },
+  {
+   "idx": 34,
+   "fault": "MM",
+   "scope": "env",
+   "src": "B0005#87,B0006#87,B0007#87,B0018#87",
+   "cell": 2,
+   "inj_at": 40,
+   "style": "step",
+   "params": "mag:1.040",
+   "nsamples": 167,
+   "max_dev": null,
+   "detected": 1,
+   "falsepos": 0,
+   "det_lat_samples": 0,
+   "faults": {
+    "ov": 0,
+    "uv": 0,
+    "ot": 0,
+    "mm": 1,
+    "sens": 0
+   },
+   "events": [
+    "bms-sup: FAULT_MM at sample 41 -> contactor OPEN"
+   ]
+  },
+  {
+   "idx": 35,
+   "fault": "MM",
+   "scope": "env",
+   "src": "B0005#96,B0006#96,B0007#96,B0018#96",
+   "cell": 2,
+   "inj_at": 26,
+   "style": "ramp",
+   "params": "step:0.090",
+   "nsamples": 169,
+   "max_dev": null,
+   "detected": 1,
+   "falsepos": 0,
+   "det_lat_samples": 2,
+   "faults": {
+    "ov": 0,
+    "uv": 0,
+    "ot": 0,
+    "mm": 1,
+    "sens": 0
+   },
+   "events": [
+    "bms-sup: FAULT_MM at sample 29 -> contactor OPEN"
+   ]
+  },
+  {
+   "idx": 36,
+   "fault": "MM",
+   "scope": "env",
+   "src": "B0005#105,B0006#105,B0007#105,B0018#105",
+   "cell": 1,
+   "inj_at": 26,
+   "style": "ramp",
+   "params": "step:0.090",
+   "nsamples": 167,
+   "max_dev": null,
+   "detected": 1,
+   "falsepos": 0,
+   "det_lat_samples": 2,
+   "faults": {
+    "ov": 0,
+    "uv": 0,
+    "ot": 0,
+    "mm": 1,
+    "sens": 0
+   },
+   "events": [
+    "bms-sup: FAULT_MM at sample 29 -> contactor OPEN"
+   ]
+  },
+  {
+   "idx": 37,
+   "fault": "MM",
+   "scope": "env",
+   "src": "B0005#114,B0006#114,B0007#114,B0018#114",
+   "cell": 2,
+   "inj_at": 22,
+   "style": "step",
+   "params": "mag:1.480",
+   "nsamples": 164,
+   "max_dev": null,
+   "detected": 1,
+   "falsepos": 0,
+   "det_lat_samples": 0,
+   "faults": {
+    "ov": 0,
+    "uv": 0,
+    "ot": 0,
+    "mm": 1,
+    "sens": 0
+   },
+   "events": [
+    "bms-sup: FAULT_MM at sample 23 -> contactor OPEN"
+   ]
+  },
+  {
+   "idx": 38,
+   "fault": "MM",
+   "scope": "env",
+   "src": "B0005#122,B0006#122,B0007#122,B0018#122",
+   "cell": 3,
+   "inj_at": 44,
+   "style": "ramp",
+   "params": "step:0.120",
+   "nsamples": 164,
+   "max_dev": null,
+   "detected": 1,
+   "falsepos": 0,
+   "det_lat_samples": 1,
+   "faults": {
+    "ov": 0,
+    "uv": 0,
+    "ot": 0,
+    "mm": 1,
+    "sens": 0
+   },
+   "events": [
+    "bms-sup: FAULT_MM at sample 46 -> contactor OPEN"
+   ]
+  },
+  {
+   "idx": 39,
+   "fault": "MM",
+   "scope": "env",
+   "src": "B0005#131,B0006#131,B0007#131,B0018#131",
+   "cell": 2,
+   "inj_at": 31,
+   "style": "step",
+   "params": "mag:0.560",
+   "nsamples": 160,
+   "max_dev": null,
+   "detected": 1,
+   "falsepos": 0,
+   "det_lat_samples": 0,
+   "faults": {
+    "ov": 0,
+    "uv": 0,
+    "ot": 0,
+    "mm": 1,
+    "sens": 0
+   },
+   "events": [
+    "bms-sup: FAULT_MM at sample 32 -> contactor OPEN"
+   ]
+  },
+  {
+   "idx": 40,
+   "fault": "FREEZE",
+   "scope": "env",
+   "src": "B0005#87,B0006#87,B0007#87,B0018#87",
+   "cell": 1,
+   "inj_at": 36,
+   "style": "hold",
+   "params": "freeze_ms:563",
+   "nsamples": 167,
+   "max_dev": null,
+   "detected": 1,
+   "falsepos": 0,
+   "det_lat_samples": -1,
+   "faults": {
+    "ov": 0,
+    "uv": 0,
+    "ot": 0,
+    "mm": 0,
+    "sens": 1
+   },
+   "events": [
+    "bms-sup: FAULT_SENS gap=303ms -> contactor OPEN (fail-safe)"
+   ]
+  },
+  {
+   "idx": 41,
+   "fault": "FREEZE",
+   "scope": "env",
+   "src": "B0005#96,B0006#96,B0007#96,B0018#96",
+   "cell": 3,
+   "inj_at": 36,
+   "style": "hold",
+   "params": "freeze_ms:450",
+   "nsamples": 169,
+   "max_dev": null,
+   "detected": 1,
+   "falsepos": 0,
+   "det_lat_samples": -1,
+   "faults": {
+    "ov": 0,
+    "uv": 0,
+    "ot": 0,
+    "mm": 0,
+    "sens": 1
+   },
+   "events": [
+    "bms-sup: FAULT_SENS gap=302ms -> contactor OPEN (fail-safe)"
+   ]
+  },
+  {
+   "idx": 42,
+   "fault": "FREEZE",
+   "scope": "env",
+   "src": "B0005#105,B0006#105,B0007#105,B0018#105",
+   "cell": 1,
+   "inj_at": 33,
+   "style": "hold",
+   "params": "freeze_ms:609",
+   "nsamples": 167,
+   "max_dev": null,
+   "detected": 1,
+   "falsepos": 0,
+   "det_lat_samples": -1,
+   "faults": {
+    "ov": 0,
+    "uv": 0,
+    "ot": 0,
+    "mm": 0,
+    "sens": 1
+   },
+   "events": [
+    "bms-sup: FAULT_SENS gap=303ms -> contactor OPEN (fail-safe)"
+   ]
+  },
+  {
+   "idx": 43,
+   "fault": "FREEZE",
+   "scope": "env",
+   "src": "B0005#114,B0006#114,B0007#114,B0018#114",
+   "cell": 2,
+   "inj_at": 28,
+   "style": "hold",
+   "params": "freeze_ms:314",
+   "nsamples": 164,
+   "max_dev": null,
+   "detected": 1,
+   "falsepos": 0,
+   "det_lat_samples": -1,
+   "faults": {
+    "ov": 0,
+    "uv": 0,
+    "ot": 0,
+    "mm": 0,
+    "sens": 1
+   },
+   "events": [
+    "bms-sup: FAULT_SENS gap=303ms -> contactor OPEN (fail-safe)"
+   ]
+  },
+  {
+   "idx": 44,
+   "fault": "FREEZE",
+   "scope": "env",
+   "src": "B0005#122,B0006#122,B0007#122,B0018#122",
+   "cell": 3,
+   "inj_at": 40,
+   "style": "hold",
+   "params": "freeze_ms:624",
+   "nsamples": 164,
+   "max_dev": null,
+   "detected": 1,
+   "falsepos": 0,
+   "det_lat_samples": -1,
+   "faults": {
+    "ov": 0,
+    "uv": 0,
+    "ot": 0,
+    "mm": 0,
+    "sens": 1
+   },
+   "events": [
+    "bms-sup: FAULT_SENS gap=302ms -> contactor OPEN (fail-safe)"
+   ]
+  },
+  {
+   "idx": 45,
+   "fault": "FREEZE",
+   "scope": "env",
+   "src": "B0005#131,B0006#131,B0007#131,B0018#131",
+   "cell": 3,
+   "inj_at": 34,
+   "style": "hold",
+   "params": "freeze_ms:442",
+   "nsamples": 160,
+   "max_dev": null,
+   "detected": 1,
+   "falsepos": 0,
+   "det_lat_samples": -1,
+   "faults": {
+    "ov": 0,
+    "uv": 0,
+    "ot": 0,
+    "mm": 0,
+    "sens": 1
+   },
+   "events": [
+    "bms-sup: FAULT_SENS gap=303ms -> contactor OPEN (fail-safe)"
+   ]
+  },
+  {
+   "idx": 46,
+   "fault": "FREEZE",
+   "scope": "env",
+   "src": "B0005#0,B0006#0,B0007#0,B0018#0",
+   "cell": 2,
+   "inj_at": 44,
+   "style": "hold",
+   "params": "freeze_ms:426",
+   "nsamples": 178,
+   "max_dev": null,
+   "detected": 1,
+   "falsepos": 0,
+   "det_lat_samples": -1,
+   "faults": {
+    "ov": 0,
+    "uv": 0,
+    "ot": 0,
+    "mm": 0,
+    "sens": 1
+   },
+   "events": [
+    "bms-sup: FAULT_SENS gap=303ms -> contactor OPEN (fail-safe)"
+   ]
+  },
+  {
+   "idx": 47,
+   "fault": "FREEZE",
+   "scope": "env",
+   "src": "B0005#9,B0006#9,B0007#9,B0018#9",
+   "cell": 2,
+   "inj_at": 32,
+   "style": "hold",
+   "params": "freeze_ms:618",
+   "nsamples": 183,
+   "max_dev": null,
+   "detected": 1,
+   "falsepos": 0,
+   "det_lat_samples": -1,
+   "faults": {
+    "ov": 0,
+    "uv": 0,
+    "ot": 0,
+    "mm": 0,
+    "sens": 1
+   },
+   "events": [
+    "bms-sup: FAULT_SENS gap=303ms -> contactor OPEN (fail-safe)"
+   ]
+  },
+  {
+   "idx": 48,
+   "fault": "DRIFT",
+   "scope": "env",
+   "src": "B0005#105,B0006#105,B0007#105,B0018#105",
+   "cell": 2,
+   "inj_at": 42,
+   "style": "drift",
+   "params": "rate:0.0020,cap:0.20,dir:+1",
+   "nsamples": 167,
+   "max_dev": 0.2,
+   "detected": 0,
+   "falsepos": 0,
+   "det_lat_samples": -1,
+   "faults": {
+    "ov": 0,
+    "uv": 0,
+    "ot": 0,
+    "mm": 0,
+    "sens": 0
+   },
+   "events": []
+  },
+  {
+   "idx": 49,
+   "fault": "DRIFT",
+   "scope": "env",
+   "src": "B0005#114,B0006#114,B0007#114,B0018#114",
+   "cell": 1,
+   "inj_at": 24,
+   "style": "drift",
+   "params": "rate:0.0080,cap:0.35,dir:-1",
+   "nsamples": 164,
+   "max_dev": 0.35,
+   "detected": 1,
+   "falsepos": 0,
+   "det_lat_samples": 37,
+   "faults": {
+    "ov": 0,
+    "uv": 0,
+    "ot": 0,
+    "mm": 1,
+    "sens": 0
+   },
+   "events": [
+    "bms-sup: FAULT_MM at sample 62 -> contactor OPEN"
+   ]
+  },
+  {
+   "idx": 50,
+   "fault": "DRIFT",
+   "scope": "env",
+   "src": "B0005#122,B0006#122,B0007#122,B0018#122",
+   "cell": 0,
+   "inj_at": 42,
+   "style": "drift",
+   "params": "rate:0.0080,cap:0.50,dir:+1",
+   "nsamples": 164,
+   "max_dev": 0.5,
+   "detected": 1,
+   "falsepos": 0,
+   "det_lat_samples": 37,
+   "faults": {
+    "ov": 0,
+    "uv": 0,
+    "ot": 0,
+    "mm": 1,
+    "sens": 0
+   },
+   "events": [
+    "bms-sup: FAULT_MM at sample 80 -> contactor OPEN"
+   ]
+  },
+  {
+   "idx": 51,
+   "fault": "DRIFT",
+   "scope": "env",
+   "src": "B0005#131,B0006#131,B0007#131,B0018#131",
+   "cell": 3,
+   "inj_at": 27,
+   "style": "drift",
+   "params": "rate:0.0020,cap:0.35,dir:+1",
+   "nsamples": 160,
+   "max_dev": 0.266,
+   "detected": 0,
+   "falsepos": 0,
+   "det_lat_samples": -1,
+   "faults": {
+    "ov": 0,
+    "uv": 0,
+    "ot": 0,
+    "mm": 0,
+    "sens": 0
+   },
+   "events": []
+  },
+  {
+   "idx": 52,
+   "fault": "DRIFT",
+   "scope": "env",
+   "src": "B0005#0,B0006#0,B0007#0,B0018#0",
+   "cell": 2,
+   "inj_at": 43,
+   "style": "drift",
+   "params": "rate:0.0160,cap:0.20,dir:-1",
+   "nsamples": 178,
+   "max_dev": 0.2,
+   "detected": 0,
+   "falsepos": 0,
+   "det_lat_samples": -1,
+   "faults": {
+    "ov": 0,
+    "uv": 0,
+    "ot": 0,
+    "mm": 0,
+    "sens": 0
+   },
+   "events": []
+  },
+  {
+   "idx": 53,
+   "fault": "DRIFT",
+   "scope": "env",
+   "src": "B0005#9,B0006#9,B0007#9,B0018#9",
+   "cell": 1,
+   "inj_at": 33,
+   "style": "drift",
+   "params": "rate:0.0160,cap:0.50,dir:+1",
+   "nsamples": 183,
+   "max_dev": 0.5,
+   "detected": 1,
+   "falsepos": 0,
+   "det_lat_samples": 18,
+   "faults": {
+    "ov": 0,
+    "uv": 0,
+    "ot": 0,
+    "mm": 1,
+    "sens": 0
+   },
+   "events": [
+    "bms-sup: FAULT_MM at sample 52 -> contactor OPEN"
+   ]
+  },
+  {
+   "idx": 54,
+   "fault": "DRIFT",
+   "scope": "env",
+   "src": "B0005#17,B0006#17,B0007#17,B0018#17",
+   "cell": 3,
+   "inj_at": 39,
+   "style": "drift",
+   "params": "rate:0.0160,cap:0.20,dir:-1",
+   "nsamples": 187,
+   "max_dev": 0.2,
+   "detected": 0,
+   "falsepos": 0,
+   "det_lat_samples": -1,
+   "faults": {
+    "ov": 0,
+    "uv": 0,
+    "ot": 0,
+    "mm": 0,
+    "sens": 0
+   },
+   "events": []
+  },
+  {
+   "idx": 55,
+   "fault": "DRIFT",
+   "scope": "env",
+   "src": "B0005#26,B0006#26,B0007#26,B0018#26",
+   "cell": 1,
+   "inj_at": 32,
+   "style": "drift",
+   "params": "rate:0.0040,cap:0.35,dir:-1",
+   "nsamples": 185,
+   "max_dev": 0.35,
+   "detected": 1,
+   "falsepos": 0,
+   "det_lat_samples": 75,
+   "faults": {
+    "ov": 0,
+    "uv": 0,
+    "ot": 0,
+    "mm": 1,
+    "sens": 0
+   },
+   "events": [
+    "bms-sup: FAULT_MM at sample 108 -> contactor OPEN"
+   ]
+  },
+  {
+   "idx": 56,
+   "fault": "STUCK",
+   "scope": "env",
+   "src": "B0005#122,B0006#122,B0007#122,B0018#122",
+   "cell": 2,
+   "inj_at": 30,
+   "style": "stuck",
+   "params": "-",
+   "nsamples": 164,
+   "max_dev": 0.449,
+   "detected": 1,
+   "falsepos": 0,
+   "det_lat_samples": -1,
+   "faults": {
+    "ov": 0,
+    "uv": 0,
+    "ot": 0,
+    "mm": 1,
+    "sens": 0
+   },
+   "events": [
+    "bms-sup: FAULT_MM at sample 117 -> contactor OPEN"
+   ]
+  },
+  {
+   "idx": 57,
+   "fault": "STUCK",
+   "scope": "env",
+   "src": "B0005#131,B0006#131,B0007#131,B0018#131",
+   "cell": 0,
+   "inj_at": 23,
+   "style": "stuck",
+   "params": "-",
+   "nsamples": 160,
+   "max_dev": 0.68,
+   "detected": 1,
+   "falsepos": 0,
+   "det_lat_samples": -1,
+   "faults": {
+    "ov": 0,
+    "uv": 0,
+    "ot": 0,
+    "mm": 1,
+    "sens": 0
+   },
+   "events": [
+    "bms-sup: FAULT_MM at sample 95 -> contactor OPEN"
+   ]
+  },
+  {
+   "idx": 58,
+   "fault": "STUCK",
+   "scope": "env",
+   "src": "B0005#0,B0006#0,B0007#0,B0018#0",
+   "cell": 0,
+   "inj_at": 42,
+   "style": "stuck",
+   "params": "-",
+   "nsamples": 178,
+   "max_dev": 0.741,
+   "detected": 1,
+   "falsepos": 0,
+   "det_lat_samples": -1,
+   "faults": {
+    "ov": 0,
+    "uv": 0,
+    "ot": 0,
+    "mm": 1,
+    "sens": 0
+   },
+   "events": [
+    "bms-sup: FAULT_MM at sample 151 -> contactor OPEN"
+   ]
+  },
+  {
+   "idx": 59,
+   "fault": "STUCK",
+   "scope": "env",
+   "src": "B0005#9,B0006#9,B0007#9,B0018#9",
+   "cell": 2,
+   "inj_at": 45,
+   "style": "stuck",
+   "params": "-",
+   "nsamples": 183,
+   "max_dev": 0.497,
+   "detected": 1,
+   "falsepos": 0,
+   "det_lat_samples": -1,
+   "faults": {
+    "ov": 0,
+    "uv": 0,
+    "ot": 0,
+    "mm": 1,
+    "sens": 0
+   },
+   "events": [
+    "bms-sup: FAULT_MM at sample 161 -> contactor OPEN"
+   ]
+  },
+  {
+   "idx": 60,
+   "fault": "STUCK",
+   "scope": "env",
+   "src": "B0005#17,B0006#17,B0007#17,B0018#17",
+   "cell": 2,
+   "inj_at": 38,
+   "style": "stuck",
+   "params": "-",
+   "nsamples": 187,
+   "max_dev": 0.484,
+   "detected": 1,
+   "falsepos": 0,
+   "det_lat_samples": -1,
+   "faults": {
+    "ov": 0,
+    "uv": 0,
+    "ot": 0,
+    "mm": 1,
+    "sens": 0
+   },
+   "events": [
+    "bms-sup: FAULT_MM at sample 153 -> contactor OPEN"
+   ]
+  },
+  {
+   "idx": 61,
+   "fault": "STUCK",
+   "scope": "env",
+   "src": "B0005#26,B0006#26,B0007#26,B0018#26",
+   "cell": 3,
+   "inj_at": 36,
+   "style": "stuck",
+   "params": "-",
+   "nsamples": 185,
+   "max_dev": 0.812,
+   "detected": 1,
+   "falsepos": 0,
+   "det_lat_samples": -1,
+   "faults": {
+    "ov": 0,
+    "uv": 0,
+    "ot": 0,
+    "mm": 1,
+    "sens": 0
+   },
+   "events": [
+    "bms-sup: FAULT_MM at sample 139 -> contactor OPEN"
+   ]
+  },
+  {
+   "idx": 62,
+   "fault": "STUCK",
+   "scope": "env",
+   "src": "B0005#35,B0006#35,B0007#35,B0018#35",
+   "cell": 2,
+   "inj_at": 29,
+   "style": "stuck",
+   "params": "-",
+   "nsamples": 180,
+   "max_dev": 0.446,
+   "detected": 1,
+   "falsepos": 0,
+   "det_lat_samples": -1,
+   "faults": {
+    "ov": 0,
+    "uv": 0,
+    "ot": 0,
+    "mm": 1,
+    "sens": 0
+   },
+   "events": [
+    "bms-sup: FAULT_MM at sample 127 -> contactor OPEN"
+   ]
+  },
+  {
+   "idx": 63,
+   "fault": "STUCK",
+   "scope": "env",
+   "src": "B0005#44,B0006#44,B0007#44,B0018#44",
+   "cell": 0,
+   "inj_at": 28,
+   "style": "stuck",
+   "params": "-",
+   "nsamples": 178,
+   "max_dev": 0.512,
+   "detected": 1,
+   "falsepos": 0,
+   "det_lat_samples": -1,
+   "faults": {
+    "ov": 0,
+    "uv": 0,
+    "ot": 0,
+    "mm": 1,
+    "sens": 0
+   },
+   "events": [
+    "bms-sup: FAULT_MM at sample 121 -> contactor OPEN"
+   ]
+  },
+  {
+   "idx": 64,
+   "fault": "NONE",
+   "scope": "full",
+   "src": "B0005#0,B0006#0,B0007#0,B0018#0",
+   "cell": -1,
+   "inj_at": 0,
+   "style": "none",
+   "params": "-",
+   "nsamples": 200,
+   "max_dev": null,
+   "detected": 0,
+   "falsepos": 1,
+   "det_lat_samples": -1,
+   "faults": {
+    "ov": 0,
+    "uv": 4,
+    "ot": 0,
+    "mm": 0,
+    "sens": 0
+   },
+   "events": [
+    "bms-sup: FAULT_UV at sample 181 -> contactor OPEN",
+    "bms-sup: FAULT_UV at sample 186 -> contactor OPEN",
+    "bms-sup: FAULT_UV at sample 194 -> contactor OPEN",
+    "bms-sup: FAULT_UV at sample 198 -> contactor OPEN"
+   ]
+  }
+ ]
+}
