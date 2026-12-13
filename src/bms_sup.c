@@ -94,14 +94,26 @@ int main(int argc, char **argv) {
             case INJ_OT: detected = f_ot > 0; break;
             case INJ_MM: detected = f_mm > 0; break;
             case INJ_FREEZE: detected = f_sens > 0; break;
+            /* Blind-spot measurement grading (codes 6/7 only;
+             * the five detection rules and thresholds are
+             * unchanged - see verification/blindspot-protocol.md).
+             * A plausible liar can only be noticed by the pack
+             * cross-check, so for DRIFT detection is FAULT_MM;
+             * for STUCK any rule firing is the supervisor
+             * noticing, so any firing is detection, never a
+             * false positive. */
+            case INJ_DRIFT: detected = f_mm > 0; break;
+            case INJ_STUCK: detected = (f_ov > 0 || f_uv > 0 || f_ot > 0 ||
+                                        f_mm > 0 || f_sens > 0); break;
             default: detected = 0; break;
             }
             int falsepos = 0;
             if (inj_code != INJ_OV && f_ov > 0) falsepos = 1;
             if (inj_code != INJ_UV && f_uv > 0) falsepos = 1;
             if (inj_code != INJ_OT && f_ot > 0) falsepos = 1;
-            if (inj_code != INJ_MM && f_mm > 0) falsepos = 1;
+            if (inj_code != INJ_MM && inj_code != INJ_DRIFT && f_mm > 0) falsepos = 1;
             if (inj_code != INJ_FREEZE && f_sens > 0) falsepos = 1;
+            if (inj_code == INJ_STUCK && detected) falsepos = 0;
             printf("TRIAL cells=%d inj=%d detected=%d falsepos=%d "
                    "faults_ov=%d faults_uv=%d faults_ot=%d faults_mm=%d "
                    "faults_sens=%d det_lat_samples=%ld sens_lat_ms=%ld samples=%d "
@@ -157,7 +169,9 @@ int main(int argc, char **argv) {
                     printf("bms-sup: %s at sample %d -> detected (monitor mode: contactor stays CLOSED)\n", names[i], samples);
                 else
                     printf("bms-sup: %s at sample %d -> contactor OPEN\n", names[i], samples);
-                if (inj_code == codes[i] && inj_idx >= 0 && det_lat < 0)
+                if ((inj_code == codes[i] ||
+                     (inj_code == INJ_DRIFT && codes[i] == INJ_MM)) &&
+                    inj_idx >= 0 && det_lat < 0)
                     det_lat = samples - inj_idx;
                 if (!monitor_mode && contactor_closed) { contactor_closed = 0; transitions++; opened = 1; }
             } else if (!nows[i]) {

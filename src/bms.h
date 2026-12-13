@@ -11,6 +11,8 @@
 #define INJ_FREEZE 3
 #define INJ_MM 4
 #define INJ_UV 5
+#define INJ_DRIFT 6
+#define INJ_STUCK 7
 typedef struct {
     int type;
     float cell[BMS_MAX_CELLS];
