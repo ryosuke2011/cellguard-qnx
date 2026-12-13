@@ -197,3 +197,15 @@ are known is not a held-out set.
 - **Single supervisor.** There is no redundant checker; the
   supervisor process itself is trusted, which is exactly the
   part a production design would duplicate.
+- **Plausible-liar blind spot (measured, 2026-12-13).**
+  No rule compares a channel against its own history, so a
+  single channel that reports in-envelope values deviating
+  from the truth is detected only by the pack cross-check,
+  and only once the deviation exceeds 0.30 V. Measured
+  (pre-registered, verification/blindspot-protocol.md):
+  drifts capped at 0.20 V and channels frozen at a
+  plausible value while the truth moves up to ~0.28 V are
+  never detected, for any duration. Closing this needs a
+  per-channel plausibility/staleness model, which this
+  entry does not have. Full results: RESULTS.md,
+  "Blind-spot measurement".

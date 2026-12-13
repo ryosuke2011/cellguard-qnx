@@ -1,0 +1,181 @@
+
+TRUTH seed=60000 cells=8 fault=DRIFT cell=4 inj_at=28 style=drift rate=0.0040 cap=0.50 excursion=0.00 dir=+1
+LIARDEV seed=60000 max_dev=0.208
+TRUTH seed=60001 cells=8 fault=STUCK cell=6 inj_at=29 style=stuck rate=0.0000 cap=0.00 excursion=0.30 dir=-1
+LIARDEV seed=60001 max_dev=0.320
+TRUTH seed=60002 cells=8 fault=NONE cell=0 inj_at=34 style=none rate=0.0000 cap=0.00 excursion=0.00 dir=+0
+LIARDEV seed=60002 max_dev=0.000
+TRUTH seed=60003 cells=8 fault=DRIFT cell=6 inj_at=31 style=drift rate=0.0020 cap=0.20 excursion=0.00 dir=-1
+LIARDEV seed=60003 max_dev=0.098
+TRUTH seed=60004 cells=8 fault=STUCK cell=3 inj_at=25 style=stuck rate=0.0000 cap=0.00 excursion=0.45 dir=-1
+LIARDEV seed=60004 max_dev=0.460
+TRUTH seed=60005 cells=8 fault=NONE cell=1 inj_at=43 style=none rate=0.0000 cap=0.00 excursion=0.00 dir=+0
+LIARDEV seed=60005 max_dev=0.000
+TRUTH seed=60006 cells=8 fault=DRIFT cell=7 inj_at=34 style=drift rate=0.0020 cap=0.50 excursion=0.00 dir=+1
+LIARDEV seed=60006 max_dev=0.092
+TRUTH seed=60007 cells=8 fault=STUCK cell=1 inj_at=23 style=stuck rate=0.0000 cap=0.00 excursion=0.15 dir=+1
+LIARDEV seed=60007 max_dev=0.150
+TRUTH seed=60008 cells=8 fault=NONE cell=1 inj_at=41 style=none rate=0.0000 cap=0.00 excursion=0.00 dir=+0
+LIARDEV seed=60008 max_dev=0.000
+TRUTH seed=60009 cells=8 fault=DRIFT cell=1 inj_at=25 style=drift rate=0.0020 cap=0.50 excursion=0.00 dir=+1
+LIARDEV seed=60009 max_dev=0.110
+TRUTH seed=60010 cells=8 fault=STUCK cell=1 inj_at=33 style=stuck rate=0.0000 cap=0.00 excursion=0.45 dir=-1
+LIARDEV seed=60010 max_dev=0.450
+TRUTH seed=60011 cells=8 fault=NONE cell=2 inj_at=45 style=none rate=0.0000 cap=0.00 excursion=0.00 dir=+0
+LIARDEV seed=60011 max_dev=0.000
+TRUTH seed=60012 cells=8 fault=DRIFT cell=2 inj_at=27 style=drift rate=0.0160 cap=0.35 excursion=0.00 dir=+1
+LIARDEV seed=60012 max_dev=0.350
+TRUTH seed=60013 cells=8 fault=STUCK cell=2 inj_at=27 style=stuck rate=0.0000 cap=0.00 excursion=0.45 dir=-1
+LIARDEV seed=60013 max_dev=0.450
+TRUTH seed=60014 cells=8 fault=NONE cell=2 inj_at=44 style=none rate=0.0000 cap=0.00 excursion=0.00 dir=+0
+LIARDEV seed=60014 max_dev=0.000
+TRUTH seed=60015 cells=8 fault=DRIFT cell=3 inj_at=28 style=drift rate=0.0040 cap=0.35 excursion=0.00 dir=+1
+LIARDEV seed=60015 max_dev=0.208
+TRUTH seed=60016 cells=8 fault=STUCK cell=3 inj_at=23 style=stuck rate=0.0000 cap=0.00 excursion=0.45 dir=+1
+LIARDEV seed=60016 max_dev=0.450
+TRUTH seed=60017 cells=8 fault=NONE cell=3 inj_at=44 style=none rate=0.0000 cap=0.00 excursion=0.00 dir=+0
+LIARDEV seed=60017 max_dev=0.000
+TRUTH seed=60018 cells=8 fault=DRIFT cell=3 inj_at=34 style=drift rate=0.0160 cap=0.20 excursion=0.00 dir=+1
+LIARDEV seed=60018 max_dev=0.200
+TRUTH seed=60019 cells=8 fault=STUCK cell=4 inj_at=39 style=stuck rate=0.0000 cap=0.00 excursion=0.30 dir=+1
+LIARDEV seed=60019 max_dev=0.313
+TRUTH seed=60020 cells=8 fault=NONE cell=4 inj_at=22 style=none rate=0.0000 cap=0.00 excursion=0.00 dir=+0
+LIARDEV seed=60020 max_dev=0.000
+TRUTH seed=60021 cells=8 fault=DRIFT cell=4 inj_at=30 style=drift rate=0.0160 cap=0.20 excursion=0.00 dir=-1
+LIARDEV seed=60021 max_dev=0.200
+TRUTH seed=60022 cells=8 fault=STUCK cell=4 inj_at=22 style=stuck rate=0.0000 cap=0.00 excursion=0.45 dir=+1
+LIARDEV seed=60022 max_dev=0.460
+TRUTH seed=60023 cells=8 fault=NONE cell=2 inj_at=38 style=none rate=0.0000 cap=0.00 excursion=0.00 dir=+0
+LIARDEV seed=60023 max_dev=0.000
+TRUTH seed=60024 cells=8 fault=DRIFT cell=4 inj_at=45 style=drift rate=0.0160 cap=0.20 excursion=0.00 dir=+1
+LIARDEV seed=60024 max_dev=0.200
+TRUTH seed=60025 cells=8 fault=STUCK cell=6 inj_at=23 style=stuck rate=0.0000 cap=0.00 excursion=0.30 dir=+1
+LIARDEV seed=60025 max_dev=0.300
+TRUTH seed=60026 cells=8 fault=NONE cell=7 inj_at=33 style=none rate=0.0000 cap=0.00 excursion=0.00 dir=+0
+LIARDEV seed=60026 max_dev=0.000
+TRUTH seed=60027 cells=8 fault=DRIFT cell=1 inj_at=44 style=drift rate=0.0080 cap=0.35 excursion=0.00 dir=-1
+LIARDEV seed=60027 max_dev=0.288
+TRUTH seed=60028 cells=8 fault=STUCK cell=7 inj_at=41 style=stuck rate=0.0000 cap=0.00 excursion=0.45 dir=-1
+LIARDEV seed=60028 max_dev=0.449
+TRUTH seed=60029 cells=8 fault=NONE cell=5 inj_at=44 style=none rate=0.0000 cap=0.00 excursion=0.00 dir=+0
+LIARDEV seed=60029 max_dev=0.000
+TRUTH seed=60030 cells=8 fault=DRIFT cell=6 inj_at=41 style=drift rate=0.0040 cap=0.20 excursion=0.00 dir=+1
+LIARDEV seed=60030 max_dev=0.156
+TRUTH seed=60031 cells=8 fault=STUCK cell=0 inj_at=24 style=stuck rate=0.0000 cap=0.00 excursion=0.30 dir=-1
+LIARDEV seed=60031 max_dev=0.300
+TRUTH seed=60032 cells=8 fault=NONE cell=6 inj_at=24 style=none rate=0.0000 cap=0.00 excursion=0.00 dir=+0
+LIARDEV seed=60032 max_dev=0.000
+TRUTH seed=60033 cells=8 fault=DRIFT cell=4 inj_at=32 style=drift rate=0.0020 cap=0.50 excursion=0.00 dir=+1
+LIARDEV seed=60033 max_dev=0.096
+TRUTH seed=60034 cells=8 fault=STUCK cell=1 inj_at=38 style=stuck rate=0.0000 cap=0.00 excursion=0.45 dir=+1
+LIARDEV seed=60034 max_dev=0.450
+TRUTH seed=60035 cells=8 fault=NONE cell=7 inj_at=26 style=none rate=0.0000 cap=0.00 excursion=0.00 dir=+0
+LIARDEV seed=60035 max_dev=0.000
+TRUTH seed=60036 cells=8 fault=DRIFT cell=1 inj_at=32 style=drift rate=0.0040 cap=0.50 excursion=0.00 dir=-1
+LIARDEV seed=60036 max_dev=0.192
+TRUTH seed=60037 cells=8 fault=STUCK cell=3 inj_at=29 style=stuck rate=0.0000 cap=0.00 excursion=0.45 dir=-1
+LIARDEV seed=60037 max_dev=0.470
+TRUTH seed=60038 cells=8 fault=NONE cell=0 inj_at=39 style=none rate=0.0000 cap=0.00 excursion=0.00 dir=+0
+LIARDEV seed=60038 max_dev=0.000
+TRUTH seed=60039 cells=8 fault=DRIFT cell=7 inj_at=34 style=drift rate=0.0160 cap=0.20 excursion=0.00 dir=+1
+LIARDEV seed=60039 max_dev=0.200
+TRUTH seed=60040 cells=8 fault=STUCK cell=7 inj_at=42 style=stuck rate=0.0000 cap=0.00 excursion=0.45 dir=-1
+LIARDEV seed=60040 max_dev=0.418
+TRUTH seed=60041 cells=8 fault=NONE cell=3 inj_at=45 style=none rate=0.0000 cap=0.00 excursion=0.00 dir=+0
+LIARDEV seed=60041 max_dev=0.000
+TRUTH seed=60042 cells=8 fault=DRIFT cell=0 inj_at=38 style=drift rate=0.0020 cap=0.50 excursion=0.00 dir=-1
+LIARDEV seed=60042 max_dev=0.084
+TRUTH seed=60043 cells=8 fault=STUCK cell=4 inj_at=31 style=stuck rate=0.0000 cap=0.00 excursion=0.15 dir=-1
+LIARDEV seed=60043 max_dev=0.160
+TRUTH seed=60044 cells=8 fault=NONE cell=4 inj_at=29 style=none rate=0.0000 cap=0.00 excursion=0.00 dir=+0
+LIARDEV seed=60044 max_dev=0.000
+TRUTH seed=60045 cells=8 fault=DRIFT cell=0 inj_at=33 style=drift rate=0.0080 cap=0.35 excursion=0.00 dir=+1
+LIARDEV seed=60045 max_dev=0.350
+TRUTH seed=60046 cells=8 fault=STUCK cell=1 inj_at=24 style=stuck rate=0.0000 cap=0.00 excursion=0.30 dir=-1
+LIARDEV seed=60046 max_dev=0.300
+TRUTH seed=60047 cells=8 fault=NONE cell=5 inj_at=39 style=none rate=0.0000 cap=0.00 excursion=0.00 dir=+0
+LIARDEV seed=60047 max_dev=0.000
+TRUTH seed=60048 cells=8 fault=DRIFT cell=5 inj_at=30 style=drift rate=0.0020 cap=0.50 excursion=0.00 dir=-1
+LIARDEV seed=60048 max_dev=0.100
+TRUTH seed=60049 cells=8 fault=STUCK cell=6 inj_at=26 style=stuck rate=0.0000 cap=0.00 excursion=0.45 dir=+1
+LIARDEV seed=60049 max_dev=0.450
+TRUTH seed=60050 cells=8 fault=NONE cell=6 inj_at=24 style=none rate=0.0000 cap=0.00 excursion=0.00 dir=+0
+LIARDEV seed=60050 max_dev=0.000
+TRUTH seed=60051 cells=8 fault=DRIFT cell=2 inj_at=38 style=drift rate=0.0080 cap=0.35 excursion=0.00 dir=-1
+LIARDEV seed=60051 max_dev=0.336
+TRUTH seed=60052 cells=8 fault=STUCK cell=2 inj_at=37 style=stuck rate=0.0000 cap=0.00 excursion=0.45 dir=-1
+LIARDEV seed=60052 max_dev=0.460
+TRUTH seed=60053 cells=8 fault=NONE cell=7 inj_at=32 style=none rate=0.0000 cap=0.00 excursion=0.00 dir=+0
+LIARDEV seed=60053 max_dev=0.000
+TRUTH seed=60054 cells=8 fault=DRIFT cell=7 inj_at=31 style=drift rate=0.0020 cap=0.35 excursion=0.00 dir=+1
+LIARDEV seed=60054 max_dev=0.098
+TRUTH seed=60055 cells=8 fault=STUCK cell=0 inj_at=42 style=stuck rate=0.0000 cap=0.00 excursion=0.45 dir=-1
+LIARDEV seed=60055 max_dev=0.418
+TRUTH seed=60056 cells=8 fault=NONE cell=2 inj_at=24 style=none rate=0.0000 cap=0.00 excursion=0.00 dir=+0
+LIARDEV seed=60056 max_dev=0.000
+TRUTH seed=60057 cells=8 fault=DRIFT cell=3 inj_at=26 style=drift rate=0.0160 cap=0.50 excursion=0.00 dir=-1
+LIARDEV seed=60057 max_dev=0.500
+TRUTH seed=60058 cells=8 fault=STUCK cell=5 inj_at=22 style=stuck rate=0.0000 cap=0.00 excursion=0.45 dir=+1
+LIARDEV seed=60058 max_dev=0.460
+TRUTH seed=60059 cells=8 fault=NONE cell=3 inj_at=36 style=none rate=0.0000 cap=0.00 excursion=0.00 dir=+0
+LIARDEV seed=60059 max_dev=0.000
+TRUTH seed=60060 cells=8 fault=DRIFT cell=1 inj_at=36 style=drift rate=0.0020 cap=0.50 excursion=0.00 dir=+1
+LIARDEV seed=60060 max_dev=0.088
+TRUTH seed=60061 cells=8 fault=STUCK cell=2 inj_at=36 style=stuck rate=0.0000 cap=0.00 excursion=0.30 dir=+1
+LIARDEV seed=60061 max_dev=0.320
+TRUTH seed=60062 cells=8 fault=NONE cell=4 inj_at=24 style=none rate=0.0000 cap=0.00 excursion=0.00 dir=+0
+LIARDEV seed=60062 max_dev=0.000
+TRUTH seed=60063 cells=8 fault=DRIFT cell=2 inj_at=33 style=drift rate=0.0020 cap=0.20 excursion=0.00 dir=+1
+LIARDEV seed=60063 max_dev=0.094
+TRUTH seed=60064 cells=8 fault=STUCK cell=0 inj_at=43 style=stuck rate=0.0000 cap=0.00 excursion=0.30 dir=+1
+LIARDEV seed=60064 max_dev=0.277
+TRUTH seed=60065 cells=8 fault=NONE cell=5 inj_at=22 style=none rate=0.0000 cap=0.00 excursion=0.00 dir=+0
+LIARDEV seed=60065 max_dev=0.000
+TRUTH seed=60066 cells=8 fault=DRIFT cell=3 inj_at=23 style=drift rate=0.0160 cap=0.35 excursion=0.00 dir=+1
+LIARDEV seed=60066 max_dev=0.350
+TRUTH seed=60067 cells=8 fault=STUCK cell=5 inj_at=41 style=stuck rate=0.0000 cap=0.00 excursion=0.15 dir=-1
+LIARDEV seed=60067 max_dev=0.162
+TRUTH seed=60068 cells=8 fault=NONE cell=6 inj_at=38 style=none rate=0.0000 cap=0.00 excursion=0.00 dir=+0
+LIARDEV seed=60068 max_dev=0.000
+TRUTH seed=60069 cells=8 fault=DRIFT cell=4 inj_at=28 style=drift rate=0.0040 cap=0.35 excursion=0.00 dir=-1
+LIARDEV seed=60069 max_dev=0.208
+TRUTH seed=60070 cells=8 fault=STUCK cell=2 inj_at=39 style=stuck rate=0.0000 cap=0.00 excursion=0.15 dir=-1
+LIARDEV seed=60070 max_dev=0.150
+TRUTH seed=60071 cells=8 fault=NONE cell=5 inj_at=38 style=none rate=0.0000 cap=0.00 excursion=0.00 dir=+0
+LIARDEV seed=60071 max_dev=0.000
+TRUTH seed=60072 cells=8 fault=DRIFT cell=6 inj_at=22 style=drift rate=0.0160 cap=0.50 excursion=0.00 dir=+1
+LIARDEV seed=60072 max_dev=0.450
+TRUTH seed=60073 cells=8 fault=STUCK cell=6 inj_at=32 style=stuck rate=0.0000 cap=0.00 excursion=0.30 dir=-1
+LIARDEV seed=60073 max_dev=0.320
+TRUTH seed=60074 cells=8 fault=NONE cell=6 inj_at=42 style=none rate=0.0000 cap=0.00 excursion=0.00 dir=+0
+LIARDEV seed=60074 max_dev=0.000
+TRUTH seed=60075 cells=8 fault=DRIFT cell=6 inj_at=25 style=drift rate=0.0080 cap=0.20 excursion=0.00 dir=-1
+LIARDEV seed=60075 max_dev=0.200
+TRUTH seed=60076 cells=8 fault=STUCK cell=7 inj_at=22 style=stuck rate=0.0000 cap=0.00 excursion=0.30 dir=-1
+LIARDEV seed=60076 max_dev=0.310
+TRUTH seed=60077 cells=8 fault=NONE cell=7 inj_at=43 style=none rate=0.0000 cap=0.00 excursion=0.00 dir=+0
+LIARDEV seed=60077 max_dev=0.000
+TRUTH seed=60078 cells=8 fault=DRIFT cell=7 inj_at=32 style=drift rate=0.0040 cap=0.50 excursion=0.00 dir=+1
+LIARDEV seed=60078 max_dev=0.192
+TRUTH seed=60079 cells=8 fault=STUCK cell=7 inj_at=24 style=stuck rate=0.0000 cap=0.00 excursion=0.45 dir=-1
+LIARDEV seed=60079 max_dev=0.450
+TRUTH seed=60080 cells=8 fault=NONE cell=0 inj_at=24 style=none rate=0.0000 cap=0.00 excursion=0.00 dir=+0
+LIARDEV seed=60080 max_dev=0.000
+TRUTH seed=60081 cells=8 fault=DRIFT cell=0 inj_at=38 style=drift rate=0.0080 cap=0.50 excursion=0.00 dir=-1
+LIARDEV seed=60081 max_dev=0.336
+TRUTH seed=60082 cells=8 fault=STUCK cell=0 inj_at=24 style=stuck rate=0.0000 cap=0.00 excursion=0.30 dir=-1
+LIARDEV seed=60082 max_dev=0.300
+TRUTH seed=60083 cells=8 fault=NONE cell=0 inj_at=44 style=none rate=0.0000 cap=0.00 excursion=0.00 dir=+0
+LIARDEV seed=60083 max_dev=0.000
+TRUTH seed=60084 cells=8 fault=DRIFT cell=1 inj_at=28 style=drift rate=0.0080 cap=0.50 excursion=0.00 dir=-1
+LIARDEV seed=60084 max_dev=0.416
+TRUTH seed=60085 cells=8 fault=STUCK cell=1 inj_at=25 style=stuck rate=0.0000 cap=0.00 excursion=0.45 dir=+1
+LIARDEV seed=60085 max_dev=0.460
+TRUTH seed=60086 cells=8 fault=NONE cell=1 inj_at=32 style=none rate=0.0000 cap=0.00 excursion=0.00 dir=+0
+LIARDEV seed=60086 max_dev=0.000
+TRUTH seed=60087 cells=8 fault=DRIFT cell=5 inj_at=42 style=drift rate=0.0080 cap=0.50 excursion=0.00 dir=-1
+LIARDEV seed=60087 max_dev=0.304
+TRUTH seed=60088 cells=8 fault=STUCK cell=3 inj_at=34 style=stuck rate=0.0000 cap=0.00 excursion=0.30 dir=-1
+LIARDEV seed=60088 max_dev=0.310
+TRUTH seed=60089 cells=8 fault=NONE cell=1 inj_at=25 style=none rate=0.0000 cap=0.00 excursion=0.00 dir=+0
+LIARDEV seed=60089 max_dev=0.000

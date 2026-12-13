@@ -321,3 +321,116 @@ baseline has no contactor action at all, which the A/B above
 quantifies. The comparison tables are in
 `verification/baseline-scale.json` and
 `verification/baseline-heldout.json`.
+
+## Blind-spot measurement (2026-12-13, pre-registered)
+
+Every fault above announces itself: a value leaves the
+envelope, the pack total disagrees, or the stream stops.
+This section measures the opposite class - a **plausible
+liar**: one cell channel that keeps streaming in-envelope
+values that are wrong. Protocol:
+`verification/blindspot-protocol.md`, committed before the
+run (7030ce6); predictions P1-P4 were registered in advance.
+Two new generator modes (codes 6/7 in the existing marker
+scheme; the supervisor's five rules and thresholds are
+unchanged - its diff is grading-only for the new codes, and
+the canonical guest-test.sh suite was re-run on the rebuilt
+binaries as a regression gate: **14/14 PASS**,
+`verification/blindspot-gate.log`):
+
+- **DRIFT** - the reported value of one channel walks away
+  from its true value (rate 0.002-0.016 V/sample, cap
+  0.20/0.35/0.50 V, either direction), clamped to
+  [2.90, 4.20] V so no value threshold can fire.
+- **STUCK** - the reported value freezes at its last honest
+  reading while the true value trends away underneath it
+  (excursion 0.15/0.30/0.45 V). The stream never stops, so
+  the silence rule cannot fire - the in-envelope freeze,
+  distinct from INJ_FREEZE.
+
+In both modes pack_v is generated from the true cell
+values (the independent pack path of the MM design; a liar
+that also owned the pack reading would blind even the
+cross-check - named here as a scope limit, not measured).
+90 trials, seeds 60000-60089 (never used before), 8 cells,
+one stats session, run exactly once. Raw logs:
+`verification/blindspot-gen.log` (TRUTH + LIARDEV),
+`verification/blindspot-sup.log` (TRIAL); aggregation by
+`tools/analyze_blindspot.py` into
+`verification/blindspot-results.json`; the generator's
+deviation arithmetic is replicated on the host by
+`tools/replicate_liardev.py` (matches all 90 LIARDEV lines
+to print precision).
+
+**Result: the blind spot is exactly the pack-plausibility
+tolerance.** Across all 90 trials the OV, UV, OT and SENS
+counters never fired - not once, in any mode (prediction
+P1 holds). The only rule that ever fired was FAULT_MM.
+
+| Mode | Trials | Detected | How |
+|------|--------|----------|-----|
+| DRIFT | 30 | 9 | all FAULT_MM, contactor opened in all 9 |
+| STUCK | 30 | 24 | all FAULT_MM, contactor opened in all 24 |
+| NONE | 30 | 0 (correct) | no counter of any rule in any trial (P4 holds) |
+
+- **DRIFT**: detection is an exact step function of the
+  realized deviation (P2 holds, no exceptions): every
+  trial whose deviation crossed 0.30 V was detected
+  (smallest detected 0.304 V), and none at or below was
+  (largest undetected 0.288 V). The 21 undetected include
+  all 7 trials capped at 0.20 V - lies that by construction
+  can never cross, however long they persist - and slow
+  drifts (0.002 V/sample) that reached only ~0.09-0.11 V
+  inside the 80-sample window. Detection latency equals
+  the crossing time (18 samples at 0.016 V/sample, 37 at
+  0.008): the supervisor fires on the crossing sample.
+- **STUCK**, by drawn excursion: 0.15 V -> **0/4 detected**
+  (realized deviation 0.150-0.162 V); 0.45 V -> **15/15**
+  (realized 0.418-0.470 V); 0.30 V -> 9/11. The 0.30 group
+  is the boundary itself: realized deviation is the
+  excursion plus/minus the pattern phase (up to 0.02 V),
+  and four trials landed within 2e-7 of exactly 0.300 V
+  (replication-verified) and split 3 detected / 1 not on
+  float32 summation rounding inside the supervisor's pack
+  sum. One further 0.30 trial realized only 0.277 V (trend
+  window and phase) and was not detected. Every trial that
+  realized >= 0.310 V was detected; none at <= 0.277 V
+  was. P3 therefore holds everywhere except exactly at
+  the tolerance, where the outcome is rounding noise -
+  stated as such, not smoothed over. (The TRIAL line's
+  det_lat_samples is -1 for STUCK trials by grading
+  design: latency is attributed only to a trial's own
+  rule code, and to DRIFT via MM. STUCK detection is
+  recorded by the faults_mm counter.)
+
+**Why the invisible lies are invisible** - no rule compares
+a channel against its own history: there is no per-channel
+staleness or plausibility check. OV/UV bound only the
+reported value, which the liar keeps plausible; SENS
+watches the stream, which never stops; OT is uninvolved.
+The pack cross-check is the sole witness, and its
+tolerance defines the blind spot: **a single-channel lie
+whose pack discrepancy stays below 0.30 V - a permanent
+0.20 V drift, a channel frozen at a plausible value while
+the truth moves a quarter of a volt - is undetectable by
+this supervisor, for any duration.** The threshold-only
+baseline of the previous section detects **0 of the 54**
+liar fault trials (its three counters are zero everywhere
+in this campaign): on this fault class the plausibility
+rule is the difference between 33 detections and none.
+
+### Operational incidents (recorded under the protocol)
+
+1. First driver attempt: the QEMU binary was absent (the
+   VM had been replaced since the morning's runs - the
+   known disappearance pattern). Reinstalled
+   qemu-system-x86 8.2.2 via apt, which required the
+   authenticated egress proxy (the stock apt proxy config
+   stalls). Zero trials produced.
+2. Second attempt: the guest deploy curl failed
+   (connection refused) - a freshly booted guest mounts
+   its disk (~16 s) well before its network can fetch
+   (~38 s), and the readiness probe only checked the disk.
+   The driver was amended to retry the deploy until the
+   fetch path answers. Zero trials produced. The campaign
+   then ran exactly once, as registered.

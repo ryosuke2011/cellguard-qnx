@@ -1,0 +1,149 @@
+
+FORGE-RESULT: PASS normal-closed-no-faults
+FORGE-RESULT: PASS overvolt-detected
+FORGE-RESULT: PASS overvolt-contactor-open
+FORGE-RESULT: PASS undervolt-detected
+FORGE-RESULT: PASS undervolt-contactor-open
+FORGE-RESULT: PASS overtemp-detected
+FORGE-RESULT: PASS freeze-failsafe
+FORGE-RESULT: PASS freeze-recovery-reclose
+FORGE-RESULT: PASS mismatch-detected
+TRUTH seed=1 cells=16 fault=UV cell=15 inj_at=37 style=step ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRUTH seed=2 cells=16 fault=OT cell=5 inj_at=32 style=ramp ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRUTH seed=3 cells=16 fault=MM cell=11 inj_at=29 style=ramp ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRUTH seed=4 cells=16 fault=FREEZE cell=13 inj_at=28 style=hold ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRUTH seed=5 cells=16 fault=NONE cell=14 inj_at=30 style=ramp ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRUTH seed=6 cells=16 fault=OV cell=12 inj_at=34 style=step ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRUTH seed=7 cells=16 fault=UV cell=3 inj_at=31 style=ramp ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRUTH seed=8 cells=16 fault=OT cell=0 inj_at=34 style=ramp ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRUTH seed=9 cells=16 fault=MM cell=12 inj_at=39 style=step ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRUTH seed=10 cells=16 fault=FREEZE cell=4 inj_at=41 style=hold ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRUTH seed=11 cells=16 fault=NONE cell=8 inj_at=32 style=step ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRUTH seed=12 cells=16 fault=OV cell=1 inj_at=31 style=step ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRUTH seed=13 cells=16 fault=UV cell=13 inj_at=45 style=step ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRUTH seed=14 cells=16 fault=OT cell=13 inj_at=24 style=step ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRUTH seed=15 cells=16 fault=MM cell=1 inj_at=37 style=step ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRUTH seed=16 cells=16 fault=FREEZE cell=6 inj_at=37 style=hold ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRUTH seed=17 cells=16 fault=NONE cell=2 inj_at=33 style=step ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRUTH seed=18 cells=16 fault=OV cell=2 inj_at=37 style=ramp ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRUTH seed=19 cells=16 fault=UV cell=6 inj_at=35 style=step ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRUTH seed=20 cells=16 fault=OT cell=7 inj_at=35 style=ramp ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRUTH seed=21 cells=16 fault=MM cell=3 inj_at=22 style=ramp ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRUTH seed=22 cells=16 fault=FREEZE cell=11 inj_at=30 style=hold ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRUTH seed=23 cells=16 fault=NONE cell=12 inj_at=44 style=ramp ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRUTH seed=24 cells=16 fault=OV cell=5 inj_at=39 style=step ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRUTH seed=25 cells=16 fault=UV cell=15 inj_at=30 style=ramp ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRUTH seed=26 cells=16 fault=OT cell=1 inj_at=45 style=ramp ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRUTH seed=27 cells=16 fault=MM cell=7 inj_at=30 style=step ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRUTH seed=28 cells=16 fault=FREEZE cell=4 inj_at=27 style=hold ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRUTH seed=29 cells=16 fault=NONE cell=6 inj_at=31 style=ramp ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRUTH seed=30 cells=16 fault=OV cell=8 inj_at=41 style=step ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRUTH seed=31 cells=16 fault=UV cell=9 inj_at=23 style=ramp ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRUTH seed=32 cells=16 fault=OT cell=11 inj_at=44 style=step ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRUTH seed=33 cells=16 fault=MM cell=9 inj_at=28 style=ramp ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRUTH seed=34 cells=16 fault=FREEZE cell=15 inj_at=38 style=hold ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRUTH seed=35 cells=16 fault=NONE cell=0 inj_at=38 style=step ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRUTH seed=101 cells=4 fault=NONE cell=3 inj_at=25 style=step ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRUTH seed=102 cells=4 fault=OV cell=1 inj_at=26 style=ramp ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRUTH seed=103 cells=4 fault=UV cell=2 inj_at=24 style=step ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRUTH seed=104 cells=4 fault=OT cell=3 inj_at=32 style=ramp ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRUTH seed=105 cells=4 fault=MM cell=3 inj_at=27 style=step ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRUTH seed=106 cells=4 fault=FREEZE cell=3 inj_at=32 style=hold ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRUTH seed=107 cells=4 fault=NONE cell=3 inj_at=42 style=ramp ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRUTH seed=108 cells=4 fault=OV cell=0 inj_at=44 style=ramp ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRUTH seed=109 cells=4 fault=UV cell=0 inj_at=40 style=ramp ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRUTH seed=110 cells=4 fault=OT cell=0 inj_at=45 style=step ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRUTH seed=111 cells=4 fault=MM cell=1 inj_at=30 style=ramp ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRUTH seed=112 cells=4 fault=FREEZE cell=1 inj_at=36 style=hold ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRUTH seed=113 cells=4 fault=NONE cell=1 inj_at=23 style=step ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRUTH seed=114 cells=4 fault=OV cell=1 inj_at=32 style=ramp ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRUTH seed=115 cells=4 fault=UV cell=2 inj_at=38 style=step ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRUTH seed=116 cells=4 fault=OT cell=2 inj_at=41 style=step ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRUTH seed=117 cells=4 fault=MM cell=2 inj_at=37 style=step ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRUTH seed=118 cells=4 fault=FREEZE cell=2 inj_at=25 style=hold ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRUTH seed=119 cells=4 fault=NONE cell=0 inj_at=44 style=ramp ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRUTH seed=120 cells=4 fault=OV cell=2 inj_at=26 style=step ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRUTH seed=121 cells=4 fault=UV cell=0 inj_at=30 style=step ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRUTH seed=122 cells=4 fault=OT cell=2 inj_at=26 style=step ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRUTH seed=123 cells=4 fault=MM cell=3 inj_at=28 style=ramp ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRUTH seed=124 cells=4 fault=FREEZE cell=1 inj_at=35 style=hold ambient=25 deg_cell=-1 deg_sag=0.00 noise=0.00
+TRIAL cells=16 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+TRIAL cells=16 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+TRIAL cells=16 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+TRIAL cells=16 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=302 samples=80 opened=1 exposed=0 sens_exposed_ms=302 monitor=0
+TRIAL cells=16 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+TRIAL cells=16 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+TRIAL cells=16 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+TRIAL cells=16 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+TRIAL cells=16 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+TRIAL cells=16 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=1 exposed=0 sens_exposed_ms=303 monitor=0
+TRIAL cells=16 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+TRIAL cells=16 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+TRIAL cells=16 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+TRIAL cells=16 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+TRIAL cells=16 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+TRIAL cells=16 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=302 samples=80 opened=1 exposed=0 sens_exposed_ms=302 monitor=0
+TRIAL cells=16 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+TRIAL cells=16 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+TRIAL cells=16 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+TRIAL cells=16 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+TRIAL cells=16 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+TRIAL cells=16 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=302 samples=80 opened=1 exposed=0 sens_exposed_ms=302 monitor=0
+TRIAL cells=16 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+TRIAL cells=16 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+TRIAL cells=16 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+TRIAL cells=16 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+TRIAL cells=16 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+TRIAL cells=16 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=1 exposed=0 sens_exposed_ms=303 monitor=0
+TRIAL cells=16 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+TRIAL cells=16 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+TRIAL cells=16 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+TRIAL cells=16 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+TRIAL cells=16 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=2 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+TRIAL cells=16 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=1 exposed=0 sens_exposed_ms=303 monitor=0
+TRIAL cells=16 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+TRIAL cells=4 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+TRIAL cells=4 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+TRIAL cells=4 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+TRIAL cells=4 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=4 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+TRIAL cells=4 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+TRIAL cells=4 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=1 exposed=0 sens_exposed_ms=303 monitor=0
+TRIAL cells=4 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+TRIAL cells=4 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+TRIAL cells=4 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=3 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+TRIAL cells=4 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+TRIAL cells=4 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=3 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+TRIAL cells=4 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=302 samples=80 opened=1 exposed=0 sens_exposed_ms=302 monitor=0
+TRIAL cells=4 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+TRIAL cells=4 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+TRIAL cells=4 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+TRIAL cells=4 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+TRIAL cells=4 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+TRIAL cells=4 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=1 exposed=0 sens_exposed_ms=303 monitor=0
+TRIAL cells=4 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+TRIAL cells=4 inj=1 detected=1 falsepos=0 faults_ov=1 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+TRIAL cells=4 inj=5 detected=1 falsepos=0 faults_ov=0 faults_uv=1 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+TRIAL cells=4 inj=2 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=1 faults_mm=0 faults_sens=0 det_lat_samples=0 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+TRIAL cells=4 inj=4 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=1 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+TRIAL cells=4 inj=3 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=1 det_lat_samples=-1 sens_lat_ms=303 samples=80 opened=1 exposed=0 sens_exposed_ms=303 monitor=0
+bms-sup: STATS-DONE trials=59
+STATS-COUNT truth16=35 trial16=35 truth4=24 trial4=24
+FORGE-RESULT: PASS stats-trial-count-match
+STATS cells=4 trials=24 fault_trials=20 detected=20 missed=0 falsepos_trials=0 det_lat_samples[min=0 mean=0.88 max=4] freeze_sens_lat_ms[min=302 mean=302.75 max=303]
+STATS-TYPE cells=4 fault=NONE trials=4 detected=0
+STATS-TYPE cells=4 fault=OV trials=4 detected=4
+STATS-TYPE cells=4 fault=OT trials=4 detected=4
+STATS-TYPE cells=4 fault=FREEZE trials=4 detected=4
+STATS-TYPE cells=4 fault=MM trials=4 detected=4
+STATS-TYPE cells=4 fault=UV trials=4 detected=4
+FORGE-RESULT: PASS stats-4cell-detection-complete
+FORGE-RESULT: PASS stats-4cell-no-false-positives
+STATS cells=16 trials=35 fault_trials=29 detected=29 missed=0 falsepos_trials=0 det_lat_samples[min=0 mean=0.70 max=2] freeze_sens_lat_ms[min=302 mean=302.50 max=303]
+STATS-TYPE cells=16 fault=NONE trials=6 detected=0
+STATS-TYPE cells=16 fault=OV trials=5 detected=5
+STATS-TYPE cells=16 fault=OT trials=6 detected=6
+STATS-TYPE cells=16 fault=FREEZE trials=6 detected=6
+STATS-TYPE cells=16 fault=MM trials=6 detected=6
+STATS-TYPE cells=16 fault=UV trials=6 detected=6
+FORGE-RESULT: PASS stats-16cell-detection-complete
+FORGE-RESULT: PASS stats-16cell-no-false-positives

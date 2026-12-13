@@ -1,0 +1,245 @@
+
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=6 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 67 -> contactor OPEN
+TRIAL cells=8 inj=7 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=6 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 52 -> contactor OPEN
+TRIAL cells=8 inj=7 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=6 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=7 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=6 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 61 -> contactor OPEN
+TRIAL cells=8 inj=7 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 46 -> contactor OPEN
+TRIAL cells=8 inj=6 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=18 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 55 -> contactor OPEN
+TRIAL cells=8 inj=7 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=6 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 51 -> contactor OPEN
+TRIAL cells=8 inj=7 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=6 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 78 -> contactor OPEN
+bms-sup: FAULT_MM at sample 80 -> contactor OPEN
+TRIAL cells=8 inj=7 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=2 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=6 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 48 -> contactor OPEN
+bms-sup: FAULT_MM at sample 50 -> contactor OPEN
+TRIAL cells=8 inj=7 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=2 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=6 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=7 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=6 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 67 -> contactor OPEN
+TRIAL cells=8 inj=7 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=6 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 64 -> contactor OPEN
+bms-sup: FAULT_MM at sample 67 -> contactor OPEN
+bms-sup: FAULT_MM at sample 70 -> contactor OPEN
+bms-sup: FAULT_MM at sample 73 -> contactor OPEN
+bms-sup: FAULT_MM at sample 76 -> contactor OPEN
+bms-sup: FAULT_MM at sample 79 -> contactor OPEN
+TRIAL cells=8 inj=7 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=6 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=6 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 66 -> contactor OPEN
+TRIAL cells=8 inj=7 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=6 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 55 -> contactor OPEN
+TRIAL cells=8 inj=7 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=6 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 70 -> contactor OPEN
+TRIAL cells=8 inj=7 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=6 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=7 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 71 -> contactor OPEN
+TRIAL cells=8 inj=6 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=37 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 64 -> contactor OPEN
+bms-sup: FAULT_MM at sample 67 -> contactor OPEN
+bms-sup: FAULT_MM at sample 70 -> contactor OPEN
+bms-sup: FAULT_MM at sample 73 -> contactor OPEN
+bms-sup: FAULT_MM at sample 76 -> contactor OPEN
+bms-sup: FAULT_MM at sample 79 -> contactor OPEN
+TRIAL cells=8 inj=7 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=6 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=6 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 54 -> contactor OPEN
+TRIAL cells=8 inj=7 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 76 -> contactor OPEN
+TRIAL cells=8 inj=6 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=37 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 64 -> contactor OPEN
+TRIAL cells=8 inj=7 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=6 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 70 -> contactor OPEN
+TRIAL cells=8 inj=7 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 45 -> contactor OPEN
+TRIAL cells=8 inj=6 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=18 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 48 -> contactor OPEN
+bms-sup: FAULT_MM at sample 50 -> contactor OPEN
+TRIAL cells=8 inj=7 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=2 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=6 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 75 -> contactor OPEN
+bms-sup: FAULT_MM at sample 77 -> contactor OPEN
+bms-sup: FAULT_MM at sample 80 -> contactor OPEN
+TRIAL cells=8 inj=7 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=3 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=6 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=7 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 42 -> contactor OPEN
+TRIAL cells=8 inj=6 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=18 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=7 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=6 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=7 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 41 -> contactor OPEN
+TRIAL cells=8 inj=6 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=18 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 70 -> contactor OPEN
+TRIAL cells=8 inj=7 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=6 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 61 -> contactor OPEN
+bms-sup: FAULT_MM at sample 64 -> contactor OPEN
+bms-sup: FAULT_MM at sample 67 -> contactor OPEN
+bms-sup: FAULT_MM at sample 70 -> contactor OPEN
+bms-sup: FAULT_MM at sample 73 -> contactor OPEN
+bms-sup: FAULT_MM at sample 76 -> contactor OPEN
+bms-sup: FAULT_MM at sample 79 -> contactor OPEN
+TRIAL cells=8 inj=7 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=7 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=6 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 52 -> contactor OPEN
+TRIAL cells=8 inj=7 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 76 -> contactor OPEN
+TRIAL cells=8 inj=6 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=37 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 64 -> contactor OPEN
+bms-sup: FAULT_MM at sample 67 -> contactor OPEN
+bms-sup: FAULT_MM at sample 70 -> contactor OPEN
+bms-sup: FAULT_MM at sample 73 -> contactor OPEN
+bms-sup: FAULT_MM at sample 76 -> contactor OPEN
+bms-sup: FAULT_MM at sample 79 -> contactor OPEN
+TRIAL cells=8 inj=7 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=6 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 66 -> contactor OPEN
+TRIAL cells=8 inj=6 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=37 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 51 -> contactor OPEN
+bms-sup: FAULT_MM at sample 53 -> contactor OPEN
+TRIAL cells=8 inj=7 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=2 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 80 -> contactor OPEN
+TRIAL cells=8 inj=6 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=1 faults_sens=0 det_lat_samples=37 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+bms-sup: FAULT_MM at sample 73 -> contactor OPEN
+bms-sup: FAULT_MM at sample 76 -> contactor OPEN
+bms-sup: FAULT_MM at sample 79 -> contactor OPEN
+TRIAL cells=8 inj=7 detected=1 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=3 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=1 exposed=1 sens_exposed_ms=0 monitor=0
+bms-sup: contactor CLOSED at sample 20 (20 clean samples)
+TRIAL cells=8 inj=0 detected=0 falsepos=0 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=0 faults_sens=0 det_lat_samples=-1 sens_lat_ms=0 samples=80 opened=0 exposed=0 sens_exposed_ms=0 monitor=0
+bms-sup: STATS-DONE trials=90
+bms-sup: FINAL samples=7200 faults_ov=0 faults_uv=0 faults_ot=0 faults_mm=62 faults_sens=0 contactor=OPEN transitions=123 det_lat_samples=-1 sens_lat_ms=0
