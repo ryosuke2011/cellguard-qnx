@@ -18,12 +18,12 @@ pre { background: #f6f6f6; border: 1px solid #ddd; padding: 0.7em; overflow-x: a
 </style></head><body>
 <h1>QNX Forge report - qnx-bms</h1>
 <p><span class="badge pass">PASS</span> all stages passed</p>
-<p class="meta">Started: 2026-12-11T20:21:32+0000</p>
+<p class="meta">Started: 2026-12-13T10:51:30+0000</p>
 <h2>Stages</h2><table><tr><th>Stage</th><th>Status</th><th>Seconds</th><th>Details</th></tr>
-<tr><td>build</td><td><span class="chip pass">OK</span></td><td>0.09</td><td>rc=0</td></tr>
-<tr><td>boot</td><td><span class="chip pass">OK</span></td><td>0.0</td><td>guest reused</td></tr>
+<tr><td>build</td><td><span class="chip pass">OK</span></td><td>0.02</td><td>rc=0</td></tr>
+<tr><td>boot</td><td><span class="chip pass">OK</span></td><td>0.89</td><td>guest reused, fetch-ready probe 0.88 s</td></tr>
 <tr><td>deploy</td><td><span class="chip pass">OK</span></td><td>-</td><td>3 files deployed</td></tr>
-<tr><td>test</td><td><span class="chip pass">OK</span></td><td>162.94</td><td></td></tr>
+<tr><td>test</td><td><span class="chip pass">OK</span></td><td>163.45</td><td></td></tr>
 </table>
 <h2>Guest test results (14/14 PASS)</h2>
 <table><tr><th>Result</th><th>Test</th></tr>
@@ -44,8 +44,8 @@ pre { background: #f6f6f6; border: 1px solid #ddd; padding: 0.7em; overflow-x: a
 </table>
 <h2>Artifacts (2)</h2>
 <table><tr><th>File</th><th>Size</th><th>SHA-256</th></tr>
-<tr><td>build/bms-gen</td><td>17.5 KiB (17912 B)</td><td class="mono">1f684e0c65996612a221438fafd01ca3f1f403d7314ce86c41f58e38a106243e</td></tr>
-<tr><td>build/bms-sup</td><td>13.4 KiB (13768 B)</td><td class="mono">ef36d739e8bcb0abaacce1587c63c450d79629f48c70559308a242e8dfd1f617</td></tr>
+<tr><td>build/bms-gen</td><td>21.6 KiB (22168 B)</td><td class="mono">98ab53a8ccd58294f3d4e4d12803f182ff13b0a6d515970197ab04c83547ded2</td></tr>
+<tr><td>build/bms-sup</td><td>13.4 KiB (13768 B)</td><td class="mono">7136901b1f1c298a01f0fc53f24c1d3ee954fce8578cd8651f454de9d63b1869</td></tr>
 </table>
 <h2>Deployed files</h2><ul>
 <li>build/bms-gen</li>
@@ -60,7 +60,7 @@ STATS-TYPE cells=4 fault=MM trials=4 detected=4
 STATS-TYPE cells=4 fault=UV trials=4 detected=4
 FORGE-RESULT: PASS stats-4cell-detection-complete
 FORGE-RESULT: PASS stats-4cell-no-false-positives
-STATS cells=16 trials=35 fault_trials=29 detected=29 missed=0 falsepos_trials=0 det_lat_samples[min=0 mean=0.70 max=2] freeze_sens_lat_ms[min=302 mean=302.50 max=303]
+STATS cells=16 trials=35 fault_trials=29 detected=29 missed=0 falsepos_trials=0 det_lat_samples[min=0 mean=0.70 max=2] freeze_sens_lat_ms[min=302 mean=302.33 max=303]
 STATS-TYPE cells=16 fault=NONE trials=6 detected=0
 STATS-TYPE cells=16 fault=OV trials=5 detected=5
 STATS-TYPE cells=16 fault=OT trials=6 detected=6

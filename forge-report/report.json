@@ -1,11 +1,11 @@
 {
   "project": "qnx-bms",
-  "started": "2026-12-11T20:21:32+0000",
+  "started": "2026-12-13T10:51:30+0000",
   "stages": {
     "build": {
       "ok": true,
       "rc": 0,
-      "seconds": 0.09,
+      "seconds": 0.02,
       "log_tail": [
         "make: Entering directory '/home/hatch/workspace/hackathon-relate/qnx-bms'",
         "make: Nothing to be done for 'all'.",
@@ -14,20 +14,21 @@
       "artifacts": [
         {
           "file": "build/bms-gen",
-          "size": 17912,
-          "sha256": "1f684e0c65996612a221438fafd01ca3f1f403d7314ce86c41f58e38a106243e"
+          "size": 22168,
+          "sha256": "98ab53a8ccd58294f3d4e4d12803f182ff13b0a6d515970197ab04c83547ded2"
         },
         {
           "file": "build/bms-sup",
           "size": 13768,
-          "sha256": "ef36d739e8bcb0abaacce1587c63c450d79629f48c70559308a242e8dfd1f617"
+          "sha256": "7136901b1f1c298a01f0fc53f24c1d3ee954fce8578cd8651f454de9d63b1869"
         }
       ]
     },
     "boot": {
       "ok": true,
       "reused": true,
-      "seconds": 0.0
+      "seconds": 0.89,
+      "probe_seconds": 0.88
     },
     "deploy": {
       "ok": true,
@@ -39,7 +40,7 @@
     },
     "test": {
       "ok": true,
-      "seconds": 162.94,
+      "seconds": 163.45,
       "results": [
         {
           "name": "normal-closed-no-faults",
@@ -104,7 +105,7 @@
         "STATS-TYPE cells=4 fault=UV trials=4 detected=4",
         "FORGE-RESULT: PASS stats-4cell-detection-complete",
         "FORGE-RESULT: PASS stats-4cell-no-false-positives",
-        "STATS cells=16 trials=35 fault_trials=29 detected=29 missed=0 falsepos_trials=0 det_lat_samples[min=0 mean=0.70 max=2] freeze_sens_lat_ms[min=302 mean=302.50 max=303]",
+        "STATS cells=16 trials=35 fault_trials=29 detected=29 missed=0 falsepos_trials=0 det_lat_samples[min=0 mean=0.70 max=2] freeze_sens_lat_ms[min=302 mean=302.33 max=303]",
         "STATS-TYPE cells=16 fault=NONE trials=6 detected=0",
         "STATS-TYPE cells=16 fault=OV trials=5 detected=5",
         "STATS-TYPE cells=16 fault=OT trials=6 detected=6",

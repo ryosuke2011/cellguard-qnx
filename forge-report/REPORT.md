@@ -1,10 +1,10 @@
 # QNX Forge report - qnx-bms
 Verdict: **PASS** (all stages passed)
-Started: 2026-12-11T20:21:32+0000
+Started: 2026-12-13T10:51:30+0000
 
 ## build: OK
-- build/bms-gen (17912 B) sha256 `1f684e0c65996612...`
-- build/bms-sup (13768 B) sha256 `ef36d739e8bcb0ab...`
+- build/bms-gen (22168 B) sha256 `98ab53a8ccd58294...`
+- build/bms-sup (13768 B) sha256 `7136901b1f1c298a...`
 
 ## boot: OK
 

@@ -2,7 +2,10 @@
 # (2026-12-11, QNX 8.0 QEMU x86_64 guest, via QNX Forge: all 14 checks PASS;
 #  2026-12-12 brush-up: 3,000-trial scale run;
 #  2026-12-13: held-out evaluation, monitor/enforce A/B and the
-#  threshold-only baseline - see the last three sections)
+#  threshold-only baseline - see the last three sections;
+#  2026-12-13: blind-spot (plausible-liar) campaign - see the
+#  Blind-spot measurement section; forge-report/ regenerated
+#  against the post-blind-spot binaries, 14/14 PASS)
 
 ## Scripted scenarios
 

@@ -10,7 +10,7 @@
 - RESULTS.md scripted scenarios (20 Hz, 120 samples): normal CLOSED/no faults; OV 4.40 V, UV 2.50 V, OT 75 C, MM +1.0 V all FAULT + contactor OPEN with **det_lat_samples=0**; freeze FAULT_SENS at gap=303 ms with recovery and re-close (transitions=3).
 - **UV gap closed** — audit v2 confirms undervoltage is now verified (previously the sole claim-vs-verification gap).
 - Randomized stats RESULTS.md: **59 trials (16-cell 35 + 4-cell 24), 49 fault trials, 49/49 detected, 0 missed, 0 false-positive trials**; per-type OV 9/9, UV 10/10, OT 10/10, MM 10/10, FREEZE 10/10; electrical latency mean 0.70 (16-cell) / 0.88 (4-cell) samples; freeze mean 302.5 / 302.3 ms.
-- Forge: `forge-report/report.json` verdict PASS, **14 checks**, test 163.62 s, artifact SHA-256s (bms-gen / bms-sup).
+- Forge: `forge-report/report.json` verdict PASS, **14 checks**, test 163.45 s, artifact SHA-256s (bms-gen / bms-sup).
 - Pack expanded 4 → up to 16 cells (protocol field, README.md).
 ### Missing / deductions
 - No further Tech gap named by audit beyond scale: supervisor remains a small system; no HIL / real cell data (see Impact).
