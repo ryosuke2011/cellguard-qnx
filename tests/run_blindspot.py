@@ -182,11 +182,20 @@ def main():
             con = Console()
             wait_ready(con)
 
+            # Deploy retries: a freshly booted guest answers the
+            # shell and mounts its disk well before its network
+            # can fetch (measured ~38 s vs ~16 s on this VM), so
+            # a single curl attempt races guest readiness.
             for i, fn in enumerate(("build/bms-gen", "build/bms-sup",
                                     "guest-test.sh")):
-                dep = con.cmd(
-                    "cd %s && curl -s -O http://10.0.2.2:%d/%s"
-                    % (GUEST_DIR, PORT, fn), "DEP%d" % i, timeout=60)
+                dep = ""
+                for attempt in range(20):
+                    dep = con.cmd(
+                        "cd %s && curl -s -O http://10.0.2.2:%d/%s"
+                        % (GUEST_DIR, PORT, fn), "DEP%d" % i, timeout=60)
+                    if "rc=0" in dep:
+                        break
+                    time.sleep(5)
                 if "rc=0" not in dep:
                     raise SystemExit("deploy of %s failed: %r"
                                      % (fn, dep[-200:]))
