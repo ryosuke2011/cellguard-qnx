@@ -492,6 +492,11 @@ TRUTH and TRIAL counts asserted (65 = 65).
 | STUCK | 8 | **8** | 0 |
 | NONE  | 8 | 0 firings of any rule, in any trial | - |
 
+![Real-data validation results: per-class detection over 64 NASA PCoE envelope trials - OV, UV, OT, MM, FREEZE and STUCK 8/8, DRIFT 4/8 (the measured blind spot), NONE 0 firings](verification/realdata-detection-chart.png)
+
+(Figure generated from `verification/realdata-results.json`
+by `tools/plot_realdata_figures.py`; no new measurement.)
+
 - **P1 holds.** The five announced faults behave on real
   traces exactly as on synthetic ones: 40/40 detected,
   detection latency 0-4 samples (means 0.6-1.4 by class),
@@ -509,6 +514,14 @@ TRUTH and TRIAL counts asserted (65 = 65).
   detected at max_dev 0.350 / 0.500 / 0.500 / 0.350 V,
   undetected at 0.200 / 0.266 / 0.200 / 0.200 V - the same
   blind spot, at the same place, on real data.
+
+  ![DRIFT liar detection against realised deviation: synthetic campaign (30 trials) and real NASA PCoE traces (8 trials) form the same step function at the 0.30 V pack-plausibility tolerance](verification/drift-step-chart.png)
+
+  (Both series plotted from the committed aggregations -
+  `verification/blindspot-results.json` and
+  `verification/realdata-results.json` - by
+  `tools/plot_realdata_figures.py`, which asserts the step
+  property from the data before drawing it.)
 - **P4 fails - and the reason is measured, not spun.** The
   prediction was that a frozen channel would drift too
   slowly against a real curve to reach 0.30 V inside the
